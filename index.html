@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RDG Jeans - Inverno 2027</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#111;--bg2:#1a1a1a;--bg3:#222;--border:#2e2e2e;--gold:#a9dcf5;--gold2:#d3eefb;--white:#f0ede8;--muted:#888;--green:#3ecf72;}
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -255,6 +256,61 @@ tbody tr.ns{opacity:.35;}
 .op-save-btn{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111;border:none;padding:8px 20px;border-radius:7px;font-weight:700;font-size:.78rem;cursor:pointer;margin-top:16px;}
 .op-save-btn:hover{opacity:.9;}
 
+/* ===== PAINEL (tela projetada) - paleta da marca RDG, fonte Montserrat ===== */
+body.tvfull{background:#f1e8de;}
+body.tvfull .hdr,body.tvfull .nav{display:none;}
+body.tvfull .view{padding:0;}
+body.tvfull .tv{border-radius:0;min-height:100vh;}
+.tv{--n:#f1e8de;--n2:#fbf8f3;--n3:#e4d8c7;--lb:#40546f;--of:#263349;--sa:#e4d8c7;--sl:#c98a74;--mu:#6a7890;
+  font-family:'Montserrat','Segoe UI',sans-serif;font-size:clamp(11px,.8vw,20px);color:var(--of);background:var(--n);border-radius:14px;padding:1em 1.2em;display:flex;flex-direction:column;gap:.8em;}
+.tv b,.tv strong{font-weight:600;}
+.tv-top{display:flex;align-items:center;gap:1.1em;}
+.tv-title{font-size:1.7em;font-weight:600;letter-spacing:.1em;}
+.tv-title span{color:var(--sl);}
+.tv-sem{background:#e2b7a6;color:#263349;font-weight:700;padding:.3em 1em;border-radius:2em;letter-spacing:.08em;font-size:.85em;}
+.tv-upd{margin-left:auto;color:var(--mu);font-size:.8em;text-align:right;}
+.tv-upd b{color:var(--lb);}
+.tv-btn{background:var(--n2);border:1px solid var(--n3);color:var(--mu);border-radius:.5em;padding:.4em .9em;cursor:pointer;font-family:inherit;font-size:.8em;}
+.tv-btn:hover{color:var(--of);}
+.tv-card{background:var(--n2);border:1px solid var(--n3);border-radius:.9em;padding:.9em 1.1em;box-shadow:0 1px 3px rgba(38,51,73,.07);}
+.tv-card.hoje{background:#dbe6f4;border-color:#c3d6ee;}
+.tv-tag.ok{background:#c3d6ee;color:#263349;}
+.tv-lbl{font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:.45em;font-weight:500;}
+.tv-tag{display:inline-block;margin-left:.6em;background:#e2b7a6;color:#263349;font-size:.85em;font-weight:700;padding:.1em .6em;border-radius:1em;letter-spacing:.08em;vertical-align:middle;}
+.tv-main{display:grid;grid-template-columns:1.5fr 1fr;gap:.8em;}
+.tv-meta-row{display:flex;align-items:baseline;gap:1em;flex-wrap:wrap;}
+.tv-big{font-size:3em;font-weight:600;line-height:1;}
+.tv-of{font-size:1.1em;color:var(--mu);}
+.tv-pct{font-size:3em;font-weight:600;line-height:1;margin-left:auto;color:var(--sl);}
+.tv-bar{position:relative;background:var(--n3);border-radius:2em;height:1.3em;margin:.7em 0 1.4em;}
+.tv-bar-fill{height:100%;border-radius:2em;background:linear-gradient(90deg,#e2b7a6,#d49a85);}
+.tv-bar-mark{position:absolute;top:-.3em;bottom:-.3em;width:3px;background:var(--of);border-radius:2px;}
+.tv-bar-mark span{position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.68em;color:var(--mu);margin-top:.25em;}
+.tv-status{font-size:.95em;font-weight:500;}
+.tv-status small{display:block;color:var(--mu);font-weight:400;font-size:.82em;margin-top:.2em;}
+.tv-status.ok{color:var(--lb);}.tv-status.bad{color:var(--sl);}
+.tv-time{display:flex;justify-content:space-between;color:var(--mu);font-size:.75em;margin-top:.7em;}
+.tv-incl{color:var(--lb);font-size:.8em;font-weight:600;margin:.2em 0 .5em;}
+.tv-hoje-st{display:grid;grid-template-columns:repeat(4,1fr);gap:.6em;margin-bottom:.5em;}
+.tv-hoje-st .v{font-size:2em;font-weight:600;line-height:1.05;}
+.tv-hoje-st .s{color:var(--mu);font-size:.7em;margin-top:.1em;}
+.tv-kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:.8em;}
+.tv-kpi .v{font-size:2em;font-weight:600;line-height:1.05;}
+.tv-kpi .s{color:var(--mu);font-size:.75em;margin-top:.15em;}
+.tv-dest{display:grid;grid-template-columns:repeat(3,1fr);gap:.8em;}
+.tv-dcard{display:flex;gap:.8em;align-items:center;}
+.tv-dcard .i{font-size:1.9em;}
+.tv-dcard .n{font-size:1.1em;font-weight:600;line-height:1.15;}
+.tv-dcard .d{color:var(--mu);font-size:.78em;margin-top:.15em;}
+.tv-dcard.vazio .n{color:var(--mu);}
+.tv-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:.8em;}
+.tv-row{display:grid;grid-template-columns:1.5em 1fr auto;gap:.5em;align-items:center;padding:.2em .5em;border-radius:.35em;margin-bottom:2px;}
+.tv-row .p{color:var(--mu);font-weight:600;font-size:.9em;}
+.tv-row .p.top{color:var(--sl);}
+.tv-row .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500;font-size:.92em;}
+.tv-row .vl{font-weight:600;font-variant-numeric:tabular-nums;font-size:.92em;}
+.tv-row.zero{opacity:.45;}
+.tv-vazio{color:var(--mu);padding:1.2em 0;text-align:center;font-size:.85em;}
 </style>
 </head>
 <body>
@@ -263,11 +319,36 @@ tbody tr.ns{opacity:.35;}
   <span class="badge">INVERNO 2027</span>
 </div>
 <div class="nav">
+  <div class="nt" onclick="mudarAba('tv')">Painel</div>
   <div class="nt active" onclick="mudarAba('gerencial')">Gerencial</div>
   <div class="nt" onclick="mudarAba('grupo')">Grupo</div>
   <div class="nt" onclick="mudarAba('referencias')">Referências</div>
   <div class="nt" onclick="mudarAba('operacional')">Operacional</div>
   <div class="nt" onclick="mudarAba('comparativo')">Comparativo</div>
+</div>
+
+<!-- ===== PAINEL (tela projetada) ===== -->
+<div class="view" id="view-tv">
+  <div class="tv" id="tv-root">
+    <div class="tv-top">
+      <div class="tv-title">RDG <span>INVERNO 2027</span></div>
+      <div class="tv-sem" id="tv-sem">--</div>
+      <div class="tv-upd">Atualizado em <b id="tv-atualizado">--</b> &nbsp;·&nbsp; Dados até <b id="tv-dadosate">--</b></div>
+      <button class="tv-btn" onclick="tvTelaCheia()">⛶ Tela cheia</button>
+    </div>
+    <div class="tv-main">
+      <div class="tv-card" id="tv-meta"></div>
+      <div class="tv-card hoje" id="tv-hoje"></div>
+    </div>
+    <div class="tv-kpis" id="tv-kpis"></div>
+    <div class="tv-dest" id="tv-dest"></div>
+    <div class="tv-cols">
+      <div class="tv-card"><div class="tv-lbl">Top quantidade · coleção</div><div id="tv-topq"></div></div>
+      <div class="tv-card"><div class="tv-lbl">Top aberturas · coleção</div><div id="tv-topab"></div></div>
+      <div class="tv-card"><div class="tv-lbl">% da cota · coleção</div><div id="tv-cota"></div></div>
+      <div class="tv-card"><div class="tv-lbl" id="tv-semlbl">Ranking da semana</div><div id="tv-rksem"></div></div>
+    </div>
+  </div>
 </div>
 
 <!-- ===== GERENCIAL ===== -->
@@ -606,6 +687,11 @@ var mesAtual=11, semanaAtual=7;
 var SEM_INI=new Date(2026,9,12), VENDA_INI=new Date(2026,9,13), VENDA_FIM=new Date(2027,2,26), N_SEMANAS=24;
 var DATA_ATUALIZACAO='30/11/2026';
 var DATA_DADOS_ATE='27/11/2026';
+var META_COLECAO = 115000;      // meta da coleção em peças (trocar na próxima coleção)
+var DESTAQUE_MIN_PCT = 20;      // só vira destaque da coleção (aba Gerencial e TV) quem passou desse % da cota
+var HOJE_JSON = null;           // pedidos do dia (hoje.json); null = mostra a prévia de exemplo
+var HOJE_INFO = null;           // hora da última leitura dos pedidos do dia
+var SEMANA_CAL = null;          // semana do calendário (vem do dados.json); vazio = calcula pela data
 var REF_DATA_ATUALIZACAO='30/11/2026';
 var REF_DATA_VENDA_ATE='29/11/2026';
 function renderDatasAtualizacao(){
@@ -3419,7 +3505,7 @@ function renderBarrasSimples(canvasId,chartRef,lista){
 }
 
 function renderGerDestaques(listaAcum){
-  var ativos=listaAcum.filter(function(r){return r.ativo && r.qtde>0;});
+  var ativos=listaAcum.filter(function(r){return r.ativo && r.qtde>0 && r.pct>DESTAQUE_MIN_PCT;});  // regra: só quem passou de 20% da cota
   var cards=[];
   var topQ=[].concat(ativos).sort(function(a,b){return b.qtde-a.qtde;});
   if(topQ.length>0)cards.push({icon:'📊',label:'Top Quantidade',name:topQ[0].nome,desc:fmtInt(topQ[0].qtde)+' pecas na colecao'});
@@ -3431,6 +3517,7 @@ function renderGerDestaques(listaAcum){
   if(topT.length>0)cards.push({icon:'💰',label:'Melhor Ticket',name:topT[0].nome,desc:'R$ '+topT[0].ticket.toFixed(2)+' por peca'});
   var html='';
   for(var i=0;i<cards.length;i++)html+='<div class="ger-dest-card"><div class="dicon">'+cards[i].icon+'</div><div class="dinfo"><div class="dlabel">'+cards[i].label+'</div><div class="dname">'+cards[i].name+'</div><div class="ddesc">'+cards[i].desc+'</div></div></div>';
+  if(!html) html='<div class="ger-dest-card"><div class="dinfo"><div class="dname">Sem destaque ainda</div><div class="ddesc">Precisa passar de '+DESTAQUE_MIN_PCT+'% da cota</div></div></div>';
   document.getElementById('ger-destaques-grid').innerHTML=html;
 }
 
@@ -3992,10 +4079,12 @@ function renderOpComparativo(){
 }
 
 function mudarAba(tab){
-  var abas=['gerencial','grupo','referencias','operacional'];
+  var abas=['tv','gerencial','grupo','referencias','operacional','comparativo'];
+  if(tab!=='tv') document.body.classList.remove('tvfull');
   document.querySelectorAll('.nt').forEach(function(t,i){t.classList.toggle('active',abas[i]===tab);});
   document.querySelectorAll('.view').forEach(function(v){v.classList.remove('active');});
   document.getElementById('view-'+tab).classList.add('active');
+  if(tab==='tv') renderTV();
   if(tab==='grupo') renderGrupo();
   if(tab==='referencias') renderReferencias();
   if(tab==='operacional') renderOperacional();
@@ -4216,6 +4305,132 @@ renderGrupo();
 renderDatasAtualizacao();
 
 // ============================================================
+// ABA PAINEL (primeira aba, para TV/monitor) - só peças, sem valores em dinheiro
+// ============================================================
+// "Hoje": enquanto o robô não traz os pedidos do dia (dados.json -> "hoje"), mostra esta PRÉVIA de exemplo
+var HOJE_PREVIA = [
+  {cod:'00037',qtde:291,pedidos:3,cliCompra:1,cliNov:0},
+  {cod:'00032',qtde:148,pedidos:3,cliCompra:1,cliNov:0}
+];
+function semanaCalendario(){ return SEMANA_CAL || calcSem(); }
+// soma os pedidos de HOJE (hoje.json) a uma lista de dados, so se o dados.json ainda nao inclui o dia de hoje
+function hojeValeSomar(){
+  if(!HOJE_JSON || !HOJE_JSON.length) return false;
+  var p=(DATA_DADOS_ATE||'').split('/'); if(p.length!==3) return false;
+  var ate=new Date(parseInt(p[2],10),parseInt(p[1],10)-1,parseInt(p[0],10)), h=new Date(); h.setHours(0,0,0,0);
+  return ate<h;
+}
+function somaHoje(base){
+  base=base||[];
+  if(!hojeValeSomar()) return base;
+  var out=base.map(function(r){ var o={}; for(var k in r) o[k]=r[k]; return o; }), m={};
+  out.forEach(function(r){ m[r.cod]=r; });
+  HOJE_JSON.forEach(function(h){
+    var r=m[h.cod];
+    if(!r){ r={cod:h.cod,vlr:0,qtde:0,pedidos:0,cliNov:0,cliCompra:0,ticket:0}; m[h.cod]=r; out.push(r); }
+    r.qtde+=h.qtde||0; r.pedidos+=h.pedidos||0;
+  });
+  return out;
+}
+function qtdeHoje(){ var q=0; if(hojeValeSomar()) HOJE_JSON.forEach(function(h){ q+=h.qtde||0; }); return q; }
+function tvN(n){ return Math.round(n).toLocaleString('pt-BR'); }
+function tvP(n){ return n.toFixed(1).replace('.',','); }
+function tvLista(itens, vazio, cor){
+  cor=cor||'rgba(195,214,238,.9)';
+  if(!itens.length) return '<div class="tv-vazio">'+vazio+'</div>';
+  var mx=0; itens.forEach(function(i){ if(i.barra>mx) mx=i.barra; });
+  var h='';
+  itens.forEach(function(it,k){
+    var w=mx>0?Math.min(it.barra/mx*100,100):0;
+    h+='<div class="tv-row'+(it.barra<=0?' zero':'')+'" style="background:linear-gradient(90deg,'+cor+' '+w.toFixed(1)+'%,transparent '+w.toFixed(1)+'%)">'
+      +'<span class="p'+(k<3?' top':'')+'">'+(k+1)+'</span><span class="nm">'+it.nome+'</span><span class="vl">'+it.texto+'</span></div>';
+  });
+  return h;
+}
+function tvDestaques(ativos){
+  var el=ativos.filter(function(r){ return r.pct>DESTAQUE_MIN_PCT; });
+  function lider(campo){
+    var c=el.filter(function(r){ return r[campo]>0; }); if(!c.length) return null;
+    var mx=Math.max.apply(null,c.map(function(r){return r[campo];}));
+    var emp=c.filter(function(r){ return r[campo]===mx; });
+    return {nome:emp.map(function(r){return r.nome;}).join(' e '), v:mx};
+  }
+  var a=lider('qtde'), b=lider('pct'), c=lider('cliNov');
+  return [
+    {i:'📊',t:'Top Quantidade',x:a,d:a?tvN(a.v)+' peças na coleção':''},
+    {i:'🏆',t:'Líder de Cota',x:b,d:b?tvP(b.v)+'% da cota atingida':''},
+    {i:'🌿',t:'Top Aberturas',x:c,d:c?c.v+' cliente'+(c.v>1?'s':'')+' novo'+(c.v>1?'s':''):''}
+  ].map(function(o){
+    return '<div class="tv-card tv-dcard'+(o.x?'':' vazio')+'"><div class="i">'+o.i+'</div><div><div class="tv-lbl" style="margin:0">'+o.t+'</div>'
+      +'<div class="n">'+(o.x?o.x.nome:'Sem destaque ainda')+'</div><div class="d">'+(o.x?o.d:'Precisa passar de '+DESTAQUE_MIN_PCT+'% da cota')+'</div></div></div>';
+  }).join('');
+}
+function tvHoje(){
+  var previa=!HOJE_JSON;
+  var lh=buildLista(HOJE_JSON||HOJE_PREVIA).filter(function(r){return r.ativo;}).sort(function(a,b){return b.qtde-a.qtde;});
+  var q=0,p=0,c=0; lh.forEach(function(r){ q+=r.qtde; p+=r.pedidos; c+=r.cliCompra; });
+  var st=function(v,s){return '<div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>';};
+  return '<div class="tv-lbl">Hoje'+(previa?'<span class="tv-tag">PRÉVIA</span>':(HOJE_INFO?'<span class="tv-tag ok">ATUALIZADO '+HOJE_INFO+'</span>':''))+'</div>'
+    +'<div class="tv-hoje-st">'+st(tvN(q),'peças')+st(p,'pedidos')+st(lh.length,'reps vendendo')+st(c,'clientes atendidos')+'</div>'
+    +tvLista(lh.slice(0,6).map(function(r){return {nome:r.nome,texto:tvN(r.qtde),barra:r.qtde};}),'Nenhuma venda hoje ainda','rgba(226,183,166,.6)');
+}
+function renderTV(){
+  var root=document.getElementById('tv-root'); if(!root) return;
+  var la=buildLista(somaHoje(dAcum)), ativos=la.filter(function(r){return r.ativo;});
+  var total=0,cn=0,ped=0,cc=0;
+  la.forEach(function(r){ total+=r.qtde; cn+=r.cliNov; ped+=r.pedidos; cc+=r.cliCompra; });
+  var sem=semanaCalendario();
+  var ls=buildLista(somaHoje(dSemDados[sem]||[])).filter(function(r){return r.ativo;}).sort(function(a,b){return b.qtde-a.qtde;});
+  var totSem=0; ls.forEach(function(r){ totSem+=r.qtde; });
+  var mCal=(new Date()).getMonth()+1, totMes=0, nomesMes=['','Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+  buildLista(somaHoje(dMesDados[mCal]||[])).forEach(function(r){ totMes+=r.qtde; });
+  setText('tv-sem','SEMANA '+sem+' / '+N_SEMANAS);
+  setText('tv-atualizado',DATA_ATUALIZACAO); setText('tv-dadosate',DATA_DADOS_ATE);
+  // meta x tempo decorrido
+  var h0=new Date(); h0.setHours(0,0,0,0);
+  var tp=Math.min(Math.max((h0-VENDA_INI)/(VENDA_FIM-VENDA_INI)*100,0),100);
+  var pm=total/META_COLECAO*100, esp=tp/100*META_COLECAO, dif=total-esp;
+  var st=(dif>=0?'<div class="tv-status ok">▲ '+tvN(dif)+' peças acima do esperado para hoje':'<div class="tv-status bad">▼ '+tvN(-dif)+' peças abaixo do esperado para hoje')
+    +'<small>Esperado até hoje: '+tvN(esp)+' peças ('+tvP(tp)+'% do prazo da coleção já passou)</small></div>';
+  var dd=function(d){return ('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear();};
+  document.getElementById('tv-meta').innerHTML=
+    '<div class="tv-lbl">Meta da coleção</div>'
+    +'<div class="tv-meta-row"><div class="tv-big">'+tvN(total)+'</div><div class="tv-of">de '+tvN(META_COLECAO)+' peças</div><div class="tv-pct">'+tvP(pm)+'%</div></div>'
+    +(qtdeHoje()>0?'<div class="tv-incl">inclui '+tvN(qtdeHoje())+' peças de hoje</div>':'')
+    +'<div class="tv-bar"><div class="tv-bar-fill" style="width:'+Math.min(pm,100).toFixed(1)+'%"></div>'
+    +'<div class="tv-bar-mark" style="left:'+tp.toFixed(1)+'%"><span>esperado hoje</span></div></div>'
+    +st+'<div class="tv-time"><span>'+dd(VENDA_INI)+'</span><span>'+dd(VENDA_FIM)+'</span></div>';
+  document.getElementById('tv-hoje').innerHTML=tvHoje();
+  var k=function(v,s){return '<div class="tv-card tv-kpi"><div class="tv-lbl">'+s[0]+'</div><div class="v">'+v+'</div><div class="s">'+s[1]+'</div></div>';};
+  document.getElementById('tv-kpis').innerHTML=
+    k(ativos.length+' / '+la.length,['Representantes ativos','já iniciaram'])
+    +k(tvN(cc),['Clientes atendidos','compraram na coleção'])
+    +k(tvN(cn),['Clientes novos','aberturas na coleção'])
+    +k(tvN(ped),['Pedidos','na coleção'])
+    +k(tvN(totMes),['Peças em '+nomesMes[mCal],'mês atual'])
+    +k(tvN(totSem),['Peças na semana '+sem,'semana atual']);
+  document.getElementById('tv-dest').innerHTML=tvDestaques(ativos);
+  // listas completas (todos os representantes que já venderam)
+  var byQ=[].concat(ativos).sort(function(a,b){return b.qtde-a.qtde;}).map(function(r){return {nome:r.nome,texto:tvN(r.qtde),barra:r.qtde};});
+  var byA=[].concat(ativos).sort(function(a,b){return b.cliNov-a.cliNov||b.qtde-a.qtde;}).map(function(r){return {nome:r.nome,texto:r.cliNov,barra:r.cliNov};});
+  var byC=[].concat(ativos).sort(function(a,b){return b.pct-a.pct;}).map(function(r){return {nome:r.nome,texto:tvP(r.pct)+'%',barra:r.pct};});
+  var bySem=ls.map(function(r){return {nome:r.nome,texto:tvN(r.qtde),barra:r.qtde};});
+  document.getElementById('tv-topq').innerHTML=tvLista(byQ,'Sem vendas ainda');
+  document.getElementById('tv-topab').innerHTML=tvLista(byA,'Sem vendas ainda');
+  document.getElementById('tv-cota').innerHTML=tvLista(byC,'Sem vendas ainda');
+  setText('tv-semlbl','Ranking da semana '+sem);
+  document.getElementById('tv-rksem').innerHTML=tvLista(bySem,'Semana '+sem+' começou. As vendas aparecem aqui na próxima atualização.');
+}
+function tvTelaCheia(){
+  var b=document.body; b.classList.toggle('tvfull');
+  if(b.classList.contains('tvfull')){ var e=document.documentElement; if(e.requestFullscreen) e.requestFullscreen().catch(function(){}); }
+  else if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen();
+}
+document.addEventListener('fullscreenchange',function(){ if(!document.fullscreenElement) document.body.classList.remove('tvfull'); });
+document.addEventListener('keydown',function(e){ if(e.key==='Escape') document.body.classList.remove('tvfull'); });
+renderTV();
+
+// ============================================================
 // ATUALIZAÇÃO AUTOMÁTICA VIA dados.json (robô Geovendas)
 // ------------------------------------------------------------
 // AUTO_DADOS = true  -> lê dados.json (gerado pelo robô) e substitui os dados embutidos acima
@@ -4233,6 +4448,7 @@ function aplicarDadosJson(d){
   dHist=[];
   Object.keys(dSemDados).forEach(function(w){dSemDados[w].forEach(function(r){dHist.push({semana:parseInt(w,10),qtde:r.qtde});});});
   // semana atual: a da coleta; se ainda sem vendas (ex.: segunda-feira), a última com dados
+  SEMANA_CAL=parseInt(d.semana_atual,10)||null;
   var s=parseInt(d.semana_atual,10)||semanaAtual;
   while(s>1 && !(dSemDados[s]&&dSemDados[s].length)) s--;
   semanaAtual=s;
@@ -4252,22 +4468,41 @@ function aplicarDadosJson(d){
 }
 // aviso (âmbar) se o robô deveria ter rodado e não rodou: dados mais antigos que o esperado
 function avisoDadosDesatualizados(d){
-  var el=document.getElementById('dt-atualizado'); if(!el||!d||!d.dados_ate) return;
+  if(!d||!d.dados_ate) return;
   var agora=new Date(), r=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate());
   var dow=r.getDay();
   if(dow===6) r.setDate(r.getDate()-1); else if(dow===0) r.setDate(r.getDate()-2);       // fim de semana: última rodada foi sexta
   else if(agora.getHours()*60+agora.getMinutes()<8*60+30) { r.setDate(r.getDate()-1); if(r.getDay()===0) r.setDate(r.getDate()-2); if(r.getDay()===6) r.setDate(r.getDate()-1); } // antes das 8h30 ainda vale a rodada anterior
   r.setDate(r.getDate()-1);                                                              // a rodada traz dados até o dia anterior
   var p=d.dados_ate.split('-'), got=new Date(parseInt(p[0],10),parseInt(p[1],10)-1,parseInt(p[2],10));
-  if(got<r){ el.style.color='#f5a623'; el.title='Atenção: os dados não foram atualizados no último dia útil. Verifique se o robô rodou.'; }
+  if(got<r){ ['dt-atualizado','tv-atualizado'].forEach(function(id){var el=document.getElementById(id); if(el){ el.style.color='#f5a623'; el.title='Atenção: os dados não foram atualizados no último dia útil. Verifique se o robô rodou.'; }}); }
 }
-if(AUTO_DADOS && typeof fetch==='function'){
+function carregarHoje(){
+  if(!AUTO_DADOS || typeof fetch!=='function') return;
+  fetch('hoje.json?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(function(d){
+    var h=new Date(), iso=h.getFullYear()+'-'+('0'+(h.getMonth()+1)).slice(-2)+'-'+('0'+h.getDate()).slice(-2);
+    if(d.data===iso){ HOJE_JSON=(d.reps||[]).slice(); HOJE_INFO=(d.atualizado_em||'').slice(11,16)||null; }
+    else { HOJE_JSON=[]; HOJE_INFO=null; }       // arquivo de outro dia: hoje ainda sem pedidos
+    renderTV();
+  }).catch(function(e){ if(window.console) console.warn('hoje.json indisponível (mostra prévia):',e); });
+}
+var _ultimoIso=null;
+function carregarDadosAuto(){
+  if(!AUTO_DADOS || typeof fetch!=='function') return;
   fetch('dados.json?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(function(d){
+    if(d.atualizado_iso && d.atualizado_iso===_ultimoIso){ avisoDadosDesatualizados(d); return; }   // nada novo
     if(aplicarDadosJson(d)){
-      initPeriodo(); renderGerencial(); renderGrupo(); renderDatasAtualizacao(); avisoDadosDesatualizados(d);
+      _ultimoIso=d.atualizado_iso||null;
+      initPeriodo(); renderGerencial(); renderGrupo(); renderDatasAtualizacao(); renderTV(); avisoDadosDesatualizados(d);
     }
   }).catch(function(e){ if(window.console) console.warn('dados.json indisponível, usando dados embutidos:',e); });
 }
+carregarDadosAuto();
+carregarHoje();
+setInterval(carregarDadosAuto, 15*60*1000);   // a TV confere sozinha a cada 15 min se saiu dado novo
+setInterval(carregarHoje, 5*60*1000);        // pedidos do dia: confere a cada 5 min
+// abrir direto no Painel (sem cabeçalho): index.html?painel  (ou ?tv)
+if(/[?&](tv|painel)(=|&|$)/.test(location.search)){ mudarAba('tv'); document.body.classList.add('tvfull'); }
 // ============================================================
 // COMPARATIVO INVERNO 2027 x INVERNO 2026 (total final da coleção anterior)
 // ============================================================
