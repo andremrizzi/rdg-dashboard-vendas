@@ -4214,6 +4214,60 @@ initRefSelect();
 renderGerencial();
 renderGrupo();
 renderDatasAtualizacao();
+
+// ============================================================
+// ATUALIZAÇÃO AUTOMÁTICA VIA dados.json (robô Geovendas)
+// ------------------------------------------------------------
+// AUTO_DADOS = true  -> lê dados.json (gerado pelo robô) e substitui os dados embutidos acima
+// AUTO_DADOS = false -> comportamento ANTERIOR: usa só os dados embutidos neste arquivo
+// Se dados.json não existir / falhar / vier vazio, o painel segue com os dados embutidos.
+// ============================================================
+var AUTO_DADOS = true;
+function aplicarDadosJson(d){
+  if(!d || !d.acum || !d.acum.reps || !d.acum.reps.length) return false;   // proteção: nunca zera o painel
+  dAcum=d.acum.reps.slice();
+  dDia=((d.dia&&d.dia.reps)||[]).slice();
+  var k;
+  for(k in (d.semanas||{})){ dSemDados[parseInt(k,10)]=(d.semanas[k].reps||[]).slice(); }
+  for(k in (d.meses||{})){ dMesDados[parseInt(k,10)]=(d.meses[k].reps||[]).slice(); }
+  dHist=[];
+  Object.keys(dSemDados).forEach(function(w){dSemDados[w].forEach(function(r){dHist.push({semana:parseInt(w,10),qtde:r.qtde});});});
+  // semana atual: a da coleta; se ainda sem vendas (ex.: segunda-feira), a última com dados
+  var s=parseInt(d.semana_atual,10)||semanaAtual;
+  while(s>1 && !(dSemDados[s]&&dSemDados[s].length)) s--;
+  semanaAtual=s;
+  // mês atual: o mês da última data com dados; se vazio, o último mês com dados
+  var partes=(d.dados_ate||'').split('-'), m=parseInt(partes[1],10)||mesAtual;
+  var ordem=[10,11,12,1,2,3], i=ordem.indexOf(m);
+  while(i>0 && !(dMesDados[ordem[i]]&&dMesDados[ordem[i]].length)) i--;
+  mesAtual=ordem[Math.max(i,0)];
+  [10,11,12,1,2,3].forEach(function(n){var el=document.getElementById('fm-'+n);if(el)el.classList.toggle('active',n===mesAtual);});
+  for(var n=1;n<=24;n++){var el=document.getElementById('fs-'+n);if(el)el.classList.toggle('active',n===semanaAtual);}
+  dMes=dMesDados[mesAtual]||[];
+  dSem=dSemDados[semanaAtual]||[];
+  // datas do cabeçalho
+  if(d.atualizado_em) DATA_ATUALIZACAO=d.atualizado_em;
+  if(partes.length===3) DATA_DADOS_ATE=partes[2]+'/'+partes[1]+'/'+partes[0];
+  return true;
+}
+// aviso (âmbar) se o robô deveria ter rodado e não rodou: dados mais antigos que o esperado
+function avisoDadosDesatualizados(d){
+  var el=document.getElementById('dt-atualizado'); if(!el||!d||!d.dados_ate) return;
+  var agora=new Date(), r=new Date(agora.getFullYear(),agora.getMonth(),agora.getDate());
+  var dow=r.getDay();
+  if(dow===6) r.setDate(r.getDate()-1); else if(dow===0) r.setDate(r.getDate()-2);       // fim de semana: última rodada foi sexta
+  else if(agora.getHours()*60+agora.getMinutes()<8*60+30) { r.setDate(r.getDate()-1); if(r.getDay()===0) r.setDate(r.getDate()-2); if(r.getDay()===6) r.setDate(r.getDate()-1); } // antes das 8h30 ainda vale a rodada anterior
+  r.setDate(r.getDate()-1);                                                              // a rodada traz dados até o dia anterior
+  var p=d.dados_ate.split('-'), got=new Date(parseInt(p[0],10),parseInt(p[1],10)-1,parseInt(p[2],10));
+  if(got<r){ el.style.color='#f5a623'; el.title='Atenção: os dados não foram atualizados no último dia útil. Verifique se o robô rodou.'; }
+}
+if(AUTO_DADOS && typeof fetch==='function'){
+  fetch('dados.json?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(function(d){
+    if(aplicarDadosJson(d)){
+      initPeriodo(); renderGerencial(); renderGrupo(); renderDatasAtualizacao(); avisoDadosDesatualizados(d);
+    }
+  }).catch(function(e){ if(window.console) console.warn('dados.json indisponível, usando dados embutidos:',e); });
+}
 // ============================================================
 // COMPARATIVO INVERNO 2027 x INVERNO 2026 (total final da coleção anterior)
 // ============================================================
