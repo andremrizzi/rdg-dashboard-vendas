@@ -303,8 +303,8 @@ body.tvfull .tv{border-radius:0;min-height:100vh;}
 .tv-dcard .n{font-size:1.1em;font-weight:600;line-height:1.15;}
 .tv-dcard .d{color:var(--mu);font-size:.78em;margin-top:.15em;}
 .tv-dcard.vazio .n{color:var(--mu);}
-.tv-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:.8em;}
-.tv-row{display:grid;grid-template-columns:1.5em 1fr auto;gap:.5em;align-items:center;padding:.2em .5em;border-radius:.35em;margin-bottom:2px;}
+.tv-cols{display:grid;grid-template-columns:repeat(5,1fr);gap:.8em;}
+.tv-row{display:grid;grid-template-columns:1.5em 1fr auto;gap:.5em;align-items:center;padding:.07em .5em;border-radius:.35em;margin-bottom:1px;}
 .tv-row .p{color:var(--mu);font-weight:600;font-size:.9em;}
 .tv-row .p.top{color:var(--sl);}
 .tv-row .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500;font-size:.92em;}
@@ -344,6 +344,7 @@ body.tvfull .tv{border-radius:0;min-height:100vh;}
     <div class="tv-dest" id="tv-dest"></div>
     <div class="tv-cols">
       <div class="tv-card"><div class="tv-lbl">Top quantidade · coleção</div><div id="tv-topq"></div></div>
+      <div class="tv-card"><div class="tv-lbl">Top clientes atendidos · coleção</div><div id="tv-topcl"></div></div>
       <div class="tv-card"><div class="tv-lbl">Top aberturas · coleção</div><div id="tv-topab"></div></div>
       <div class="tv-card"><div class="tv-lbl">% da cota · coleção</div><div id="tv-cota"></div></div>
       <div class="tv-card"><div class="tv-lbl" id="tv-semlbl">Ranking da semana</div><div id="tv-rksem"></div></div>
@@ -4411,11 +4412,14 @@ function renderTV(){
     +k(tvN(totSem),['Peças na semana '+sem,'semana atual']);
   document.getElementById('tv-dest').innerHTML=tvDestaques(ativos);
   // listas completas (todos os representantes que já venderam)
-  var byQ=[].concat(ativos).sort(function(a,b){return b.qtde-a.qtde;}).map(function(r){return {nome:r.nome,texto:tvN(r.qtde),barra:r.qtde};});
-  var byA=[].concat(ativos).sort(function(a,b){return b.cliNov-a.cliNov||b.qtde-a.qtde;}).map(function(r){return {nome:r.nome,texto:r.cliNov,barra:r.cliNov};});
-  var byC=[].concat(ativos).sort(function(a,b){return b.pct-a.pct;}).map(function(r){return {nome:r.nome,texto:tvP(r.pct)+'%',barra:r.pct};});
+  var cmp=function(campo){ return function(a,b){ return b[campo]-a[campo]||b.qtde-a.qtde||a.nome.localeCompare(b.nome); }; };
+  var byQ=[].concat(la).sort(cmp('qtde')).map(function(r){return {nome:r.nome,texto:tvN(r.qtde),barra:r.qtde};});
+  var byCl=[].concat(la).sort(cmp('cliCompra')).map(function(r){return {nome:r.nome,texto:tvN(r.cliCompra),barra:r.cliCompra};});
+  var byA=[].concat(la).sort(cmp('cliNov')).map(function(r){return {nome:r.nome,texto:r.cliNov,barra:r.cliNov};});
+  var byC=[].concat(la).sort(cmp('pct')).map(function(r){return {nome:r.nome,texto:tvP(r.pct)+'%',barra:r.pct};});
   var bySem=ls.map(function(r){return {nome:r.nome,texto:tvN(r.qtde),barra:r.qtde};});
   document.getElementById('tv-topq').innerHTML=tvLista(byQ,'Sem vendas ainda');
+  document.getElementById('tv-topcl').innerHTML=tvLista(byCl,'Sem vendas ainda');
   document.getElementById('tv-topab').innerHTML=tvLista(byA,'Sem vendas ainda');
   document.getElementById('tv-cota').innerHTML=tvLista(byC,'Sem vendas ainda');
   setText('tv-semlbl','Ranking da semana '+sem);
