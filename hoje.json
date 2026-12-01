@@ -1,7 +1,15 @@
 {
  "data": "2026-12-01",
- "atualizado_em": "01/12/2026 09:15",
- "atualizado_iso": "2026-12-01T09:15:01",
- "reps": [],
- "publicado_iso": "2026-12-01T09:15:01"
+ "atualizado_em": "01/12/2026 09:52",
+ "atualizado_iso": "2026-12-01T09:52:47",
+ "reps": [
+  {
+   "cod": "00037",
+   "qtde": 149,
+   "pedidos": 1,
+   "cliCompra": 1,
+   "cliNov": 0
+  }
+ ],
+ "publicado_iso": "2026-12-01T09:52:47"
 }
