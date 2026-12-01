@@ -1,22 +1,7 @@
 {
- "data": "2026-11-30",
- "atualizado_em": "30/11/2026 16:34",
- "atualizado_iso": "2026-11-30T16:34:54",
- "reps": [
-  {
-   "cod": "00037",
-   "qtde": 291,
-   "pedidos": 3,
-   "cliCompra": 1,
-   "cliNov": 0
-  },
-  {
-   "cod": "00032",
-   "qtde": 148,
-   "pedidos": 3,
-   "cliCompra": 1,
-   "cliNov": 0
-  }
- ],
- "publicado_iso": "2026-11-30T16:34:54"
+ "data": "2026-12-01",
+ "atualizado_em": "01/12/2026 07:46",
+ "atualizado_iso": "2026-12-01T07:46:02",
+ "reps": [],
+ "publicado_iso": "2026-12-01T07:46:02"
 }
