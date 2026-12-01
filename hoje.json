@@ -1,7 +1,22 @@
 {
  "data": "2026-12-01",
- "atualizado_em": "01/12/2026 15:30",
- "atualizado_iso": "2026-12-01T15:30:00",
- "reps": [],
- "publicado_iso": "2026-12-01T15:30:00"
+ "atualizado_em": "01/12/2026 16:08",
+ "atualizado_iso": "2026-12-01T16:08:21",
+ "reps": [
+  {
+   "cod": "00037",
+   "qtde": 306,
+   "pedidos": 3,
+   "cliCompra": 2,
+   "cliNov": 0
+  },
+  {
+   "cod": "00045",
+   "qtde": 173,
+   "pedidos": 2,
+   "cliCompra": 1,
+   "cliNov": 0
+  }
+ ],
+ "publicado_iso": "2026-12-01T16:08:21"
 }
