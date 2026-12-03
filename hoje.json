@@ -1,7 +1,7 @@
 {
  "data": "2026-12-03",
- "atualizado_em": "03/12/2026 11:11",
- "atualizado_iso": "2026-12-03T11:11:08",
+ "atualizado_em": "03/12/2026 11:26",
+ "atualizado_iso": "2026-12-03T11:26:08",
  "reps": [
   {
    "cod": "06672",
@@ -16,7 +16,14 @@
    "pedidos": 2,
    "cliCompra": 1,
    "cliNov": 0
+  },
+  {
+   "cod": "00045",
+   "qtde": 47,
+   "pedidos": 1,
+   "cliCompra": 1,
+   "cliNov": 0
   }
  ],
- "publicado_iso": "2026-12-03T11:11:08"
+ "publicado_iso": "2026-12-03T11:26:08"
 }
