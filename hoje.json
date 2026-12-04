@@ -1,43 +1,7 @@
 {
- "data": "2026-12-03",
- "atualizado_em": "03/12/2026 16:41",
- "atualizado_iso": "2026-12-03T16:41:08",
- "reps": [
-  {
-   "cod": "06672",
-   "qtde": 277,
-   "pedidos": 3,
-   "cliCompra": 1,
-   "cliNov": 0
-  },
-  {
-   "cod": "00045",
-   "qtde": 258,
-   "pedidos": 4,
-   "cliCompra": 2,
-   "cliNov": 0
-  },
-  {
-   "cod": "00032",
-   "qtde": 193,
-   "pedidos": 2,
-   "cliCompra": 1,
-   "cliNov": 0
-  },
-  {
-   "cod": "00037",
-   "qtde": 121,
-   "pedidos": 2,
-   "cliCompra": 1,
-   "cliNov": 0
-  },
-  {
-   "cod": "07891",
-   "qtde": 73,
-   "pedidos": 1,
-   "cliCompra": 1,
-   "cliNov": 0
-  }
- ],
- "publicado_iso": "2026-12-03T16:41:08"
+ "data": "2026-12-04",
+ "atualizado_em": "04/12/2026 07:45",
+ "atualizado_iso": "2026-12-04T07:45:51",
+ "reps": [],
+ "publicado_iso": "2026-12-04T07:45:51"
 }
