@@ -4588,7 +4588,7 @@ function montarSnapHoje(){
   wrap.style.display='';
   renderCompPer('comp-periodo-hoje','hoje');
 }
-function renderComparativoPeriodo(){ montarSnapHoje(); renderCompPer('comp-periodo-3011','3011'); renderCompPer('comp-periodo-3112','3112'); }
+function renderComparativoPeriodo(){ montarSnapHoje(); }
 function renderCompPer(elId,key){
   var COMP_PER_SNAP=COMP_PER_SNAPS[key];
   var el=document.getElementById(elId); if(!el) return;
@@ -4711,7 +4711,7 @@ function renderComparativoAba(){
 <!-- ===== COMPARATIVO ===== -->
 <div class="view" id="view-comparativo">
   <div id="comp-hoje-wrap" style="display:none"><div class="sec" id="comp-hoje-tit"></div><p id="comp-hoje-sub" style="font-size:.78rem;color:var(--muted);margin-bottom:14px;"></p><div id="comp-periodo-hoje" style="margin-bottom:34px"></div></div>
-  <div class="sec">Comparativo por período — até 30/11</div><p style="font-size:.78rem;color:var(--muted);margin-bottom:14px;">Inverno 2027 acumulado até a data dos dados × Inverno 2026 acumulado <b>até 30/11/2025</b>, por representante.</p><div id="comp-periodo-3011" style="margin-bottom:34px"></div><div class="sec">Comparativo por período — até final de dezembro</div><p style="font-size:.78rem;color:var(--muted);margin-bottom:14px;">Inverno 2027 acumulado até a data dos dados × Inverno 2026 acumulado <b>até 31/12/2025</b>, por representante.</p><div id="comp-periodo-3112" style="margin-bottom:34px"></div><div class="sec">Comparativo Inverno 2027 × Inverno 2026 (coleção inteira)</div>
+  <div class="sec">Comparativo Inverno 2027 × Inverno 2026 (coleção inteira)</div>
   <p style="font-size:.78rem;color:var(--muted);margin-bottom:14px;">Compara o acumulado do Inverno 2027 (venda de 13/10/2026 a 26/03/2027) com o <b>total final</b> do Inverno 2026, por representante.</p>
   <div id="comp-table"></div>
 </div>
