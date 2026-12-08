@@ -1332,8 +1332,150 @@
   "buscado_em": "2026-12-08",
   "reps": []
  },
- "atualizado_em": "08/12/2026 07:45",
- "atualizado_iso": "2026-12-08T07:45:01",
+ "inv26_ate": {
+  "de": "2025-10-13",
+  "ate": "2025-12-07",
+  "buscado_em": "2026-12-08",
+  "reps": [
+   {
+    "cod": "00032",
+    "vlr": 1025295.173,
+    "qtde": 7756,
+    "pedidos": 119,
+    "cliNov": 5,
+    "cliCompra": 52,
+    "ticket": 132.193808
+   },
+   {
+    "cod": "00037",
+    "vlr": 786072.47,
+    "qtde": 5732,
+    "pedidos": 68,
+    "cliNov": 8,
+    "cliCompra": 33,
+    "ticket": 137.137556
+   },
+   {
+    "cod": "00045",
+    "vlr": 509376.675,
+    "qtde": 3717,
+    "pedidos": 61,
+    "cliNov": 4,
+    "cliCompra": 24,
+    "ticket": 137.03973
+   },
+   {
+    "cod": "00018",
+    "vlr": 454078.35,
+    "qtde": 3471,
+    "pedidos": 56,
+    "cliNov": 3,
+    "cliCompra": 29,
+    "ticket": 130.820614
+   },
+   {
+    "cod": "06693",
+    "vlr": 352967.175,
+    "qtde": 2753,
+    "pedidos": 46,
+    "cliNov": 3,
+    "cliCompra": 20,
+    "ticket": 128.211833
+   },
+   {
+    "cod": "07606",
+    "vlr": 240938.9,
+    "qtde": 1801,
+    "pedidos": 23,
+    "cliNov": 8,
+    "cliCompra": 13,
+    "ticket": 133.780622
+   },
+   {
+    "cod": "06672",
+    "vlr": 173974.71,
+    "qtde": 1305,
+    "pedidos": 21,
+    "cliNov": 2,
+    "cliCompra": 8,
+    "ticket": 133.313954
+   },
+   {
+    "cod": "07608",
+    "vlr": 116199.245,
+    "qtde": 849,
+    "pedidos": 12,
+    "cliNov": 0,
+    "cliCompra": 6,
+    "ticket": 136.866013
+   },
+   {
+    "cod": "07607",
+    "vlr": 110263.0,
+    "qtde": 880,
+    "pedidos": 10,
+    "cliNov": 3,
+    "cliCompra": 5,
+    "ticket": 125.298864
+   },
+   {
+    "cod": "07520",
+    "vlr": 84191.4,
+    "qtde": 666,
+    "pedidos": 17,
+    "cliNov": 3,
+    "cliCompra": 7,
+    "ticket": 126.413514
+   },
+   {
+    "cod": "00040",
+    "vlr": 48460.7,
+    "qtde": 373,
+    "pedidos": 5,
+    "cliNov": 0,
+    "cliCompra": 3,
+    "ticket": 129.921448
+   },
+   {
+    "cod": "00052",
+    "vlr": 41818.6,
+    "qtde": 344,
+    "pedidos": 3,
+    "cliNov": 0,
+    "cliCompra": 2,
+    "ticket": 121.565698
+   },
+   {
+    "cod": "00038",
+    "vlr": 23994.8,
+    "qtde": 182,
+    "pedidos": 4,
+    "cliNov": 0,
+    "cliCompra": 1,
+    "ticket": 131.83956
+   },
+   {
+    "cod": "07633",
+    "vlr": 13002.0,
+    "qtde": 110,
+    "pedidos": 3,
+    "cliNov": 1,
+    "cliCompra": 1,
+    "ticket": 118.2
+   },
+   {
+    "cod": "00049",
+    "vlr": 4309.7,
+    "qtde": 33,
+    "pedidos": 1,
+    "cliNov": 0,
+    "cliCompra": 1,
+    "ticket": 130.59697
+   }
+  ]
+ },
+ "atualizado_em": "08/12/2026 11:17",
+ "atualizado_iso": "2026-12-08T11:17:04",
  "dados_ate": "2026-12-07",
  "semana_atual": 9
 }
