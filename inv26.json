@@ -1,0 +1,3604 @@
+{
+ "colecao_id": 18,
+ "semanas": {
+  "1": {
+   "de": "2025-10-13",
+   "ate": "2025-10-19",
+   "reps": []
+  },
+  "2": {
+   "de": "2025-10-20",
+   "ate": "2025-10-26",
+   "reps": [
+    {
+     "cod": "00032",
+     "vlr": 250831.793,
+     "qtde": 1940,
+     "pedidos": 20,
+     "cliNov": 0,
+     "cliCompra": 8,
+     "ticket": 129.294739
+    },
+    {
+     "cod": "00037",
+     "vlr": 88560.9,
+     "qtde": 631,
+     "pedidos": 10,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 140.350079
+    },
+    {
+     "cod": "06693",
+     "vlr": 53782.26,
+     "qtde": 435,
+     "pedidos": 9,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 123.637379
+    },
+    {
+     "cod": "00018",
+     "vlr": 6871.2,
+     "qtde": 58,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 118.468966
+    }
+   ]
+  },
+  "3": {
+   "de": "2025-10-27",
+   "ate": "2025-11-02",
+   "reps": [
+    {
+     "cod": "00037",
+     "vlr": 194273.2,
+     "qtde": 1398,
+     "pedidos": 11,
+     "cliNov": 1,
+     "cliCompra": 6,
+     "ticket": 138.965093
+    },
+    {
+     "cod": "00032",
+     "vlr": 110065.4,
+     "qtde": 826,
+     "pedidos": 14,
+     "cliNov": 0,
+     "cliCompra": 6,
+     "ticket": 133.25109
+    },
+    {
+     "cod": "06693",
+     "vlr": 66676.315,
+     "qtde": 534,
+     "pedidos": 8,
+     "cliNov": 1,
+     "cliCompra": 5,
+     "ticket": 124.862013
+    },
+    {
+     "cod": "00018",
+     "vlr": 45869.095,
+     "qtde": 376,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 121.992274
+    },
+    {
+     "cod": "07520",
+     "vlr": 35924.5,
+     "qtde": 275,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 130.634545
+    },
+    {
+     "cod": "00040",
+     "vlr": 32986.5,
+     "qtde": 255,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 129.358824
+    },
+    {
+     "cod": "06672",
+     "vlr": 10598.2,
+     "qtde": 88,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 120.434091
+    }
+   ]
+  },
+  "4": {
+   "de": "2025-11-03",
+   "ate": "2025-11-09",
+   "reps": [
+    {
+     "cod": "00032",
+     "vlr": 210307.245,
+     "qtde": 1566,
+     "pedidos": 25,
+     "cliNov": 2,
+     "cliCompra": 10,
+     "ticket": 134.295814
+    },
+    {
+     "cod": "00045",
+     "vlr": 147273.3,
+     "qtde": 1098,
+     "pedidos": 22,
+     "cliNov": 1,
+     "cliCompra": 8,
+     "ticket": 134.128689
+    },
+    {
+     "cod": "00037",
+     "vlr": 111558.27,
+     "qtde": 814,
+     "pedidos": 11,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 137.049472
+    },
+    {
+     "cod": "06672",
+     "vlr": 82211.1,
+     "qtde": 609,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 134.993596
+    },
+    {
+     "cod": "07606",
+     "vlr": 79212.3,
+     "qtde": 577,
+     "pedidos": 8,
+     "cliNov": 3,
+     "cliCompra": 4,
+     "ticket": 137.283016
+    },
+    {
+     "cod": "07608",
+     "vlr": 51426.645,
+     "qtde": 375,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 137.13772
+    },
+    {
+     "cod": "06693",
+     "vlr": 44763.8,
+     "qtde": 352,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 127.169886
+    },
+    {
+     "cod": "00018",
+     "vlr": 29680.2,
+     "qtde": 218,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 136.147706
+    },
+    {
+     "cod": "00049",
+     "vlr": 4309.7,
+     "qtde": 33,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 130.59697
+    }
+   ]
+  },
+  "5": {
+   "de": "2025-11-10",
+   "ate": "2025-11-16",
+   "reps": [
+    {
+     "cod": "00018",
+     "vlr": 349238.42,
+     "qtde": 2640,
+     "pedidos": 44,
+     "cliNov": 2,
+     "cliCompra": 25,
+     "ticket": 132.28728
+    },
+    {
+     "cod": "00037",
+     "vlr": 149389.8,
+     "qtde": 1102,
+     "pedidos": 14,
+     "cliNov": 5,
+     "cliCompra": 8,
+     "ticket": 135.562432
+    },
+    {
+     "cod": "00045",
+     "vlr": 132619.9,
+     "qtde": 941,
+     "pedidos": 13,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 140.935069
+    },
+    {
+     "cod": "00032",
+     "vlr": 122667.015,
+     "qtde": 914,
+     "pedidos": 20,
+     "cliNov": 0,
+     "cliCompra": 10,
+     "ticket": 134.208988
+    },
+    {
+     "cod": "06693",
+     "vlr": 112752.1,
+     "qtde": 869,
+     "pedidos": 17,
+     "cliNov": 1,
+     "cliCompra": 5,
+     "ticket": 129.749252
+    },
+    {
+     "cod": "06672",
+     "vlr": 52026.9,
+     "qtde": 391,
+     "pedidos": 9,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 133.061125
+    },
+    {
+     "cod": "07606",
+     "vlr": 43230.9,
+     "qtde": 341,
+     "pedidos": 4,
+     "cliNov": 2,
+     "cliCompra": 3,
+     "ticket": 126.776833
+    },
+    {
+     "cod": "07520",
+     "vlr": 18728.2,
+     "qtde": 158,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 118.532911
+    }
+   ]
+  },
+  "6": {
+   "de": "2025-11-17",
+   "ate": "2025-11-23",
+   "reps": [
+    {
+     "cod": "00032",
+     "vlr": 122983.2,
+     "qtde": 918,
+     "pedidos": 13,
+     "cliNov": 0,
+     "cliCompra": 6,
+     "ticket": 133.968627
+    },
+    {
+     "cod": "00037",
+     "vlr": 52467.5,
+     "qtde": 395,
+     "pedidos": 5,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 132.829114
+    },
+    {
+     "cod": "00045",
+     "vlr": 50297.875,
+     "qtde": 384,
+     "pedidos": 7,
+     "cliNov": 2,
+     "cliCompra": 4,
+     "ticket": 130.984049
+    },
+    {
+     "cod": "00052",
+     "vlr": 41818.6,
+     "qtde": 344,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 121.565698
+    },
+    {
+     "cod": "07607",
+     "vlr": 36210.0,
+     "qtde": 290,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 124.862069
+    },
+    {
+     "cod": "06693",
+     "vlr": 35675.6,
+     "qtde": 274,
+     "pedidos": 6,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 130.20292
+    },
+    {
+     "cod": "07608",
+     "vlr": 25490.1,
+     "qtde": 189,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 134.868254
+    },
+    {
+     "cod": "07520",
+     "vlr": 17241.8,
+     "qtde": 132,
+     "pedidos": 5,
+     "cliNov": 2,
+     "cliCompra": 2,
+     "ticket": 130.619697
+    },
+    {
+     "cod": "07606",
+     "vlr": 14940.2,
+     "qtde": 118,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 126.611864
+    },
+    {
+     "cod": "06672",
+     "vlr": 12630.9,
+     "qtde": 91,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 138.801099
+    }
+   ]
+  },
+  "7": {
+   "de": "2025-11-24",
+   "ate": "2025-11-30",
+   "reps": [
+    {
+     "cod": "00037",
+     "vlr": 95505.3,
+     "qtde": 697,
+     "pedidos": 10,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 137.023386
+    },
+    {
+     "cod": "07606",
+     "vlr": 90370.4,
+     "qtde": 676,
+     "pedidos": 8,
+     "cliNov": 2,
+     "cliCompra": 4,
+     "ticket": 133.684024
+    },
+    {
+     "cod": "00032",
+     "vlr": 87073.2,
+     "qtde": 658,
+     "pedidos": 10,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 132.330091
+    },
+    {
+     "cod": "07607",
+     "vlr": 49516.2,
+     "qtde": 388,
+     "pedidos": 5,
+     "cliNov": 2,
+     "cliCompra": 3,
+     "ticket": 127.619072
+    },
+    {
+     "cod": "06693",
+     "vlr": 39317.1,
+     "qtde": 289,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 136.045329
+    },
+    {
+     "cod": "00038",
+     "vlr": 23994.8,
+     "qtde": 182,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 131.83956
+    },
+    {
+     "cod": "00045",
+     "vlr": 18865.9,
+     "qtde": 121,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 155.916529
+    },
+    {
+     "cod": "07608",
+     "vlr": 17267.4,
+     "qtde": 126,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 137.042857
+    },
+    {
+     "cod": "00018",
+     "vlr": 16143.635,
+     "qtde": 117,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 137.979786
+    }
+   ]
+  },
+  "8": {
+   "de": "2025-12-01",
+   "ate": "2025-12-07",
+   "reps": [
+    {
+     "cod": "00045",
+     "vlr": 160319.7,
+     "qtde": 1173,
+     "pedidos": 16,
+     "cliNov": 0,
+     "cliCompra": 6,
+     "ticket": 136.674936
+    },
+    {
+     "cod": "00032",
+     "vlr": 121367.32,
+     "qtde": 934,
+     "pedidos": 17,
+     "cliNov": 3,
+     "cliCompra": 9,
+     "ticket": 129.943597
+    },
+    {
+     "cod": "00037",
+     "vlr": 94317.5,
+     "qtde": 695,
+     "pedidos": 7,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 135.708633
+    },
+    {
+     "cod": "07607",
+     "vlr": 24536.8,
+     "qtde": 202,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 121.469307
+    },
+    {
+     "cod": "07608",
+     "vlr": 22015.1,
+     "qtde": 159,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 138.459748
+    },
+    {
+     "cod": "06672",
+     "vlr": 16507.61,
+     "qtde": 126,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 131.012778
+    },
+    {
+     "cod": "00040",
+     "vlr": 15474.2,
+     "qtde": 118,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 131.137288
+    },
+    {
+     "cod": "07606",
+     "vlr": 13185.1,
+     "qtde": 89,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 148.147191
+    },
+    {
+     "cod": "07633",
+     "vlr": 13002.0,
+     "qtde": 110,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 118.2
+    },
+    {
+     "cod": "07520",
+     "vlr": 12296.9,
+     "qtde": 101,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 121.751485
+    },
+    {
+     "cod": "00018",
+     "vlr": 6275.8,
+     "qtde": 62,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 101.222581
+    }
+   ]
+  },
+  "9": {
+   "de": "2025-12-08",
+   "ate": "2025-12-14",
+   "reps": [
+    {
+     "cod": "00052",
+     "vlr": 18991.44,
+     "qtde": 154,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 123.321039
+    },
+    {
+     "cod": "06693",
+     "vlr": 11992.1,
+     "qtde": 89,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 134.742697
+    },
+    {
+     "cod": "00020",
+     "vlr": 3316.0,
+     "qtde": 40,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 82.9
+    },
+    {
+     "cod": "00045",
+     "vlr": 902.2,
+     "qtde": 8,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 112.775
+    },
+    {
+     "cod": "00032",
+     "vlr": 743.4,
+     "qtde": 6,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 123.9
+    }
+   ]
+  },
+  "10": {
+   "de": "2025-12-15",
+   "ate": "2025-12-21",
+   "reps": [
+    {
+     "cod": "00032",
+     "vlr": 17637.0,
+     "qtde": 130,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 135.669231
+    },
+    {
+     "cod": "07607",
+     "vlr": 14654.5,
+     "qtde": 105,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 139.566667
+    }
+   ]
+  },
+  "11": {
+   "de": "2025-12-22",
+   "ate": "2025-12-28",
+   "reps": []
+  },
+  "12": {
+   "de": "2025-12-29",
+   "ate": "2026-01-04",
+   "reps": []
+  },
+  "13": {
+   "de": "2026-01-05",
+   "ate": "2026-01-11",
+   "reps": [
+    {
+     "cod": "06672",
+     "vlr": 79145.1,
+     "qtde": 609,
+     "pedidos": 7,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 129.959113
+    },
+    {
+     "cod": "00037",
+     "vlr": 61939.3,
+     "qtde": 447,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 138.566667
+    },
+    {
+     "cod": "00032",
+     "vlr": 42512.71,
+     "qtde": 312,
+     "pedidos": 7,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 136.258686
+    },
+    {
+     "cod": "07606",
+     "vlr": 39237.8,
+     "qtde": 292,
+     "pedidos": 4,
+     "cliNov": 3,
+     "cliCompra": 3,
+     "ticket": 134.376027
+    },
+    {
+     "cod": "07608",
+     "vlr": 27448.7,
+     "qtde": 213,
+     "pedidos": 3,
+     "cliNov": 2,
+     "cliCompra": 2,
+     "ticket": 128.867136
+    },
+    {
+     "cod": "00020",
+     "vlr": 20255.4,
+     "qtde": 186,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 108.9
+    },
+    {
+     "cod": "00018",
+     "vlr": 15333.4,
+     "qtde": 106,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 144.654717
+    }
+   ]
+  },
+  "14": {
+   "de": "2026-01-12",
+   "ate": "2026-01-18",
+   "reps": [
+    {
+     "cod": "00037",
+     "vlr": 113141.2,
+     "qtde": 828,
+     "pedidos": 12,
+     "cliNov": 0,
+     "cliCompra": 7,
+     "ticket": 136.643961
+    },
+    {
+     "cod": "00018",
+     "vlr": 100007.9,
+     "qtde": 771,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 129.711933
+    },
+    {
+     "cod": "07606",
+     "vlr": 98609.18,
+     "qtde": 768,
+     "pedidos": 9,
+     "cliNov": 2,
+     "cliCompra": 5,
+     "ticket": 128.39737
+    },
+    {
+     "cod": "06672",
+     "vlr": 68748.4,
+     "qtde": 506,
+     "pedidos": 9,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 135.866403
+    },
+    {
+     "cod": "00032",
+     "vlr": 64743.6,
+     "qtde": 494,
+     "pedidos": 10,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 131.059919
+    },
+    {
+     "cod": "00052",
+     "vlr": 51661.0,
+     "qtde": 400,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 129.1525
+    },
+    {
+     "cod": "07332",
+     "vlr": 39610.9,
+     "qtde": 321,
+     "pedidos": 6,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 123.398442
+    },
+    {
+     "cod": "07608",
+     "vlr": 38860.6,
+     "qtde": 274,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 141.827007
+    },
+    {
+     "cod": "07607",
+     "vlr": 25601.333,
+     "qtde": 190,
+     "pedidos": 5,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 134.743858
+    },
+    {
+     "cod": "06693",
+     "vlr": 24619.775,
+     "qtde": 179,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 137.540642
+    },
+    {
+     "cod": "06679",
+     "vlr": 9211.2,
+     "qtde": 88,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 104.672727
+    },
+    {
+     "cod": "00020",
+     "vlr": 5765.8,
+     "qtde": 52,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 110.880769
+    }
+   ]
+  },
+  "15": {
+   "de": "2026-01-19",
+   "ate": "2026-01-25",
+   "reps": [
+    {
+     "cod": "00032",
+     "vlr": 187115.863,
+     "qtde": 1446,
+     "pedidos": 31,
+     "cliNov": 1,
+     "cliCompra": 17,
+     "ticket": 129.402395
+    },
+    {
+     "cod": "00045",
+     "vlr": 144258.855,
+     "qtde": 1088,
+     "pedidos": 17,
+     "cliNov": 0,
+     "cliCompra": 7,
+     "ticket": 132.590859
+    },
+    {
+     "cod": "00052",
+     "vlr": 93961.8,
+     "qtde": 712,
+     "pedidos": 8,
+     "cliNov": 1,
+     "cliCompra": 5,
+     "ticket": 131.96882
+    },
+    {
+     "cod": "00038",
+     "vlr": 88473.7,
+     "qtde": 693,
+     "pedidos": 12,
+     "cliNov": 0,
+     "cliCompra": 6,
+     "ticket": 127.667677
+    },
+    {
+     "cod": "07607",
+     "vlr": 69939.5,
+     "qtde": 585,
+     "pedidos": 9,
+     "cliNov": 3,
+     "cliCompra": 4,
+     "ticket": 119.554701
+    },
+    {
+     "cod": "00035",
+     "vlr": 64515.6,
+     "qtde": 544,
+     "pedidos": 10,
+     "cliNov": 2,
+     "cliCompra": 7,
+     "ticket": 118.594853
+    },
+    {
+     "cod": "07520",
+     "vlr": 59949.0,
+     "qtde": 460,
+     "pedidos": 6,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 130.323913
+    },
+    {
+     "cod": "00018",
+     "vlr": 50773.8,
+     "qtde": 372,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 136.48871
+    },
+    {
+     "cod": "06672",
+     "vlr": 46708.8,
+     "qtde": 342,
+     "pedidos": 6,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 136.575439
+    },
+    {
+     "cod": "00040",
+     "vlr": 39748.6,
+     "qtde": 304,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 130.751974
+    },
+    {
+     "cod": "06008",
+     "vlr": 34168.9,
+     "qtde": 271,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 126.084502
+    },
+    {
+     "cod": "07332",
+     "vlr": 32430.0,
+     "qtde": 280,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 115.821429
+    },
+    {
+     "cod": "06693",
+     "vlr": 31989.7,
+     "qtde": 253,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 126.441502
+    },
+    {
+     "cod": "07606",
+     "vlr": 30949.2,
+     "qtde": 228,
+     "pedidos": 4,
+     "cliNov": 2,
+     "cliCompra": 4,
+     "ticket": 135.742105
+    },
+    {
+     "cod": "00037",
+     "vlr": 16206.2,
+     "qtde": 118,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 137.340678
+    }
+   ]
+  },
+  "16": {
+   "de": "2026-01-26",
+   "ate": "2026-02-01",
+   "reps": [
+    {
+     "cod": "00032",
+     "vlr": 145876.49,
+     "qtde": 1144,
+     "pedidos": 22,
+     "cliNov": 1,
+     "cliCompra": 12,
+     "ticket": 127.514414
+    },
+    {
+     "cod": "00052",
+     "vlr": 122733.9,
+     "qtde": 981,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 125.111009
+    },
+    {
+     "cod": "00045",
+     "vlr": 110753.7,
+     "qtde": 833,
+     "pedidos": 11,
+     "cliNov": 1,
+     "cliCompra": 6,
+     "ticket": 132.957623
+    },
+    {
+     "cod": "00018",
+     "vlr": 90631.305,
+     "qtde": 689,
+     "pedidos": 12,
+     "cliNov": 0,
+     "cliCompra": 8,
+     "ticket": 131.540356
+    },
+    {
+     "cod": "07320",
+     "vlr": 79999.7,
+     "qtde": 633,
+     "pedidos": 7,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 126.381833
+    },
+    {
+     "cod": "06693",
+     "vlr": 71256.5,
+     "qtde": 555,
+     "pedidos": 8,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 128.39009
+    },
+    {
+     "cod": "07607",
+     "vlr": 52501.4,
+     "qtde": 388,
+     "pedidos": 6,
+     "cliNov": 3,
+     "cliCompra": 4,
+     "ticket": 135.312887
+    },
+    {
+     "cod": "06672",
+     "vlr": 44448.3,
+     "qtde": 307,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 144.782736
+    },
+    {
+     "cod": "06679",
+     "vlr": 30446.1,
+     "qtde": 249,
+     "pedidos": 4,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 122.273494
+    },
+    {
+     "cod": "07608",
+     "vlr": 13022.7,
+     "qtde": 93,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 140.029032
+    },
+    {
+     "cod": "00038",
+     "vlr": 11884.0,
+     "qtde": 100,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 118.84
+    },
+    {
+     "cod": "06008",
+     "vlr": 7987.3,
+     "qtde": 67,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 119.213433
+    },
+    {
+     "cod": "00040",
+     "vlr": 6889.9,
+     "qtde": 61,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 112.94918
+    },
+    {
+     "cod": "07520",
+     "vlr": 5160.4,
+     "qtde": 36,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 143.344444
+    },
+    {
+     "cod": "07633",
+     "vlr": 3973.6,
+     "qtde": 34,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 116.870588
+    }
+   ]
+  },
+  "17": {
+   "de": "2026-02-02",
+   "ate": "2026-02-08",
+   "reps": [
+    {
+     "cod": "07607",
+     "vlr": 184704.4,
+     "qtde": 1516,
+     "pedidos": 22,
+     "cliNov": 5,
+     "cliCompra": 10,
+     "ticket": 121.836675
+    },
+    {
+     "cod": "06672",
+     "vlr": 123228.0,
+     "qtde": 920,
+     "pedidos": 9,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 133.943478
+    },
+    {
+     "cod": "06679",
+     "vlr": 114233.6,
+     "qtde": 904,
+     "pedidos": 5,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 126.364602
+    },
+    {
+     "cod": "07608",
+     "vlr": 88793.9,
+     "qtde": 631,
+     "pedidos": 12,
+     "cliNov": 1,
+     "cliCompra": 6,
+     "ticket": 140.719334
+    },
+    {
+     "cod": "00018",
+     "vlr": 82238.79,
+     "qtde": 701,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 117.316391
+    },
+    {
+     "cod": "00032",
+     "vlr": 73819.295,
+     "qtde": 587,
+     "pedidos": 12,
+     "cliNov": 1,
+     "cliCompra": 8,
+     "ticket": 125.756891
+    },
+    {
+     "cod": "07332",
+     "vlr": 66197.565,
+     "qtde": 538,
+     "pedidos": 6,
+     "cliNov": 2,
+     "cliCompra": 5,
+     "ticket": 123.043801
+    },
+    {
+     "cod": "07606",
+     "vlr": 48925.7,
+     "qtde": 373,
+     "pedidos": 6,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 131.168097
+    },
+    {
+     "cod": "00052",
+     "vlr": 36762.8,
+     "qtde": 292,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 125.9
+    },
+    {
+     "cod": "06693",
+     "vlr": 31640.5,
+     "qtde": 235,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 134.640426
+    },
+    {
+     "cod": "07520",
+     "vlr": 27379.9,
+     "qtde": 201,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 136.218408
+    },
+    {
+     "cod": "00045",
+     "vlr": 24441.5,
+     "qtde": 185,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 132.116216
+    },
+    {
+     "cod": "07741",
+     "vlr": 24426.9,
+     "qtde": 191,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 127.889529
+    },
+    {
+     "cod": "00038",
+     "vlr": 18938.7,
+     "qtde": 153,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 123.782353
+    },
+    {
+     "cod": "07320",
+     "vlr": 14213.2,
+     "qtde": 108,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 131.603704
+    },
+    {
+     "cod": "00037",
+     "vlr": 11332.3,
+     "qtde": 87,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 130.256322
+    }
+   ]
+  },
+  "18": {
+   "de": "2026-02-09",
+   "ate": "2026-02-15",
+   "reps": [
+    {
+     "cod": "00020",
+     "vlr": 243445.51,
+     "qtde": 1966,
+     "pedidos": 15,
+     "cliNov": 0,
+     "cliCompra": 9,
+     "ticket": 123.827828
+    },
+    {
+     "cod": "00045",
+     "vlr": 166879.35,
+     "qtde": 1241,
+     "pedidos": 16,
+     "cliNov": 0,
+     "cliCompra": 10,
+     "ticket": 134.471676
+    },
+    {
+     "cod": "00052",
+     "vlr": 77454.1,
+     "qtde": 619,
+     "pedidos": 6,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 125.127787
+    },
+    {
+     "cod": "06693",
+     "vlr": 67938.4,
+     "qtde": 526,
+     "pedidos": 8,
+     "cliNov": 0,
+     "cliCompra": 6,
+     "ticket": 129.160456
+    },
+    {
+     "cod": "00037",
+     "vlr": 49593.9,
+     "qtde": 381,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 130.167717
+    },
+    {
+     "cod": "07332",
+     "vlr": 40929.9,
+     "qtde": 321,
+     "pedidos": 5,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 127.507477
+    },
+    {
+     "cod": "07520",
+     "vlr": 32105.6,
+     "qtde": 254,
+     "pedidos": 4,
+     "cliNov": 2,
+     "cliCompra": 3,
+     "ticket": 126.4
+    },
+    {
+     "cod": "07606",
+     "vlr": 26339.5,
+     "qtde": 215,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 122.509302
+    },
+    {
+     "cod": "00038",
+     "vlr": 25152.3,
+     "qtde": 197,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 127.67665
+    },
+    {
+     "cod": "06672",
+     "vlr": 21938.9,
+     "qtde": 161,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 136.26646
+    },
+    {
+     "cod": "07607",
+     "vlr": 19455.0,
+     "qtde": 160,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 121.59375
+    },
+    {
+     "cod": "00032",
+     "vlr": 17771.4,
+     "qtde": 136,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 130.672059
+    },
+    {
+     "cod": "07608",
+     "vlr": 17436.3,
+     "qtde": 117,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 149.028205
+    },
+    {
+     "cod": "07320",
+     "vlr": 12361.0,
+     "qtde": 110,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 112.372727
+    }
+   ]
+  },
+  "19": {
+   "de": "2026-02-16",
+   "ate": "2026-02-22",
+   "reps": [
+    {
+     "cod": "00045",
+     "vlr": 186599.565,
+     "qtde": 1399,
+     "pedidos": 13,
+     "cliNov": 1,
+     "cliCompra": 11,
+     "ticket": 133.380675
+    },
+    {
+     "cod": "07607",
+     "vlr": 117947.5,
+     "qtde": 975,
+     "pedidos": 12,
+     "cliNov": 9,
+     "cliCompra": 10,
+     "ticket": 120.971795
+    },
+    {
+     "cod": "00037",
+     "vlr": 105503.6,
+     "qtde": 804,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 131.223383
+    },
+    {
+     "cod": "00032",
+     "vlr": 57899.4,
+     "qtde": 426,
+     "pedidos": 5,
+     "cliNov": 3,
+     "cliCompra": 4,
+     "ticket": 135.914085
+    },
+    {
+     "cod": "07332",
+     "vlr": 45167.4,
+     "qtde": 366,
+     "pedidos": 4,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 123.408197
+    },
+    {
+     "cod": "00052",
+     "vlr": 26391.7,
+     "qtde": 223,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 118.34843
+    },
+    {
+     "cod": "06672",
+     "vlr": 25073.0,
+     "qtde": 180,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 139.294444
+    },
+    {
+     "cod": "00038",
+     "vlr": 6005.5,
+     "qtde": 45,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 133.455556
+    },
+    {
+     "cod": "06693",
+     "vlr": 4696.965,
+     "qtde": 38,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 123.604342
+    }
+   ]
+  },
+  "20": {
+   "de": "2026-02-23",
+   "ate": "2026-03-01",
+   "reps": [
+    {
+     "cod": "06008",
+     "vlr": 143895.5,
+     "qtde": 1225,
+     "pedidos": 16,
+     "cliNov": 1,
+     "cliCompra": 11,
+     "ticket": 117.465714
+    },
+    {
+     "cod": "00020",
+     "vlr": 130246.35,
+     "qtde": 1106,
+     "pedidos": 12,
+     "cliNov": 1,
+     "cliCompra": 9,
+     "ticket": 117.763427
+    },
+    {
+     "cod": "00052",
+     "vlr": 117513.1,
+     "qtde": 949,
+     "pedidos": 7,
+     "cliNov": 0,
+     "cliCompra": 7,
+     "ticket": 123.828346
+    },
+    {
+     "cod": "00035",
+     "vlr": 112116.9,
+     "qtde": 901,
+     "pedidos": 9,
+     "cliNov": 0,
+     "cliCompra": 7,
+     "ticket": 124.436071
+    },
+    {
+     "cod": "00032",
+     "vlr": 103389.55,
+     "qtde": 784,
+     "pedidos": 12,
+     "cliNov": 1,
+     "cliCompra": 10,
+     "ticket": 131.874426
+    },
+    {
+     "cod": "00045",
+     "vlr": 79351.51,
+     "qtde": 608,
+     "pedidos": 9,
+     "cliNov": 1,
+     "cliCompra": 5,
+     "ticket": 130.512352
+    },
+    {
+     "cod": "07607",
+     "vlr": 71964.5,
+     "qtde": 535,
+     "pedidos": 4,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 134.513084
+    },
+    {
+     "cod": "00037",
+     "vlr": 54753.4,
+     "qtde": 416,
+     "pedidos": 4,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 131.61875
+    },
+    {
+     "cod": "07608",
+     "vlr": 47592.3,
+     "qtde": 327,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 145.542202
+    },
+    {
+     "cod": "00018",
+     "vlr": 38387.0,
+     "qtde": 310,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 123.829032
+    },
+    {
+     "cod": "06672",
+     "vlr": 33375.0,
+     "qtde": 240,
+     "pedidos": 5,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 139.0625
+    },
+    {
+     "cod": "07320",
+     "vlr": 31234.8,
+     "qtde": 252,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 123.947619
+    },
+    {
+     "cod": "06693",
+     "vlr": 26405.6,
+     "qtde": 194,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 136.11134
+    },
+    {
+     "cod": "07520",
+     "vlr": 15165.7,
+     "qtde": 113,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 134.209735
+    },
+    {
+     "cod": "00040",
+     "vlr": 7742.1,
+     "qtde": 59,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 131.222034
+    },
+    {
+     "cod": "07606",
+     "vlr": 6159.3,
+     "qtde": 37,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 166.467568
+    }
+   ]
+  },
+  "21": {
+   "de": "2026-03-02",
+   "ate": "2026-03-08",
+   "reps": [
+    {
+     "cod": "06008",
+     "vlr": 151249.475,
+     "qtde": 1271,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 119.000374
+    },
+    {
+     "cod": "00035",
+     "vlr": 116387.5,
+     "qtde": 915,
+     "pedidos": 10,
+     "cliNov": 0,
+     "cliCompra": 9,
+     "ticket": 127.199454
+    },
+    {
+     "cod": "00032",
+     "vlr": 87193.12,
+     "qtde": 641,
+     "pedidos": 7,
+     "cliNov": 2,
+     "cliCompra": 6,
+     "ticket": 136.026708
+    },
+    {
+     "cod": "00045",
+     "vlr": 76138.4,
+     "qtde": 576,
+     "pedidos": 8,
+     "cliNov": 2,
+     "cliCompra": 7,
+     "ticket": 132.184722
+    },
+    {
+     "cod": "07607",
+     "vlr": 56218.9,
+     "qtde": 461,
+     "pedidos": 5,
+     "cliNov": 4,
+     "cliCompra": 5,
+     "ticket": 121.949892
+    },
+    {
+     "cod": "06679",
+     "vlr": 54312.6,
+     "qtde": 444,
+     "pedidos": 6,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 122.325676
+    },
+    {
+     "cod": "00038",
+     "vlr": 51618.8,
+     "qtde": 422,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 122.319431
+    },
+    {
+     "cod": "07606",
+     "vlr": 42815.2,
+     "qtde": 328,
+     "pedidos": 5,
+     "cliNov": 2,
+     "cliCompra": 4,
+     "ticket": 130.534146
+    },
+    {
+     "cod": "00052",
+     "vlr": 33627.1,
+     "qtde": 249,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 135.048594
+    },
+    {
+     "cod": "00049",
+     "vlr": 32603.4,
+     "qtde": 276,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 118.128261
+    },
+    {
+     "cod": "00018",
+     "vlr": 27421.49,
+     "qtde": 249,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 110.126466
+    },
+    {
+     "cod": "00040",
+     "vlr": 25916.9,
+     "qtde": 201,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 128.939801
+    },
+    {
+     "cod": "07520",
+     "vlr": 19317.7,
+     "qtde": 153,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 126.259477
+    },
+    {
+     "cod": "07320",
+     "vlr": 8200.1,
+     "qtde": 79,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 103.798734
+    },
+    {
+     "cod": "00037",
+     "vlr": 7746.2,
+     "qtde": 58,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 133.555172
+    },
+    {
+     "cod": "06693",
+     "vlr": 7223.7,
+     "qtde": 53,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 136.296226
+    }
+   ]
+  },
+  "22": {
+   "de": "2026-03-09",
+   "ate": "2026-03-15",
+   "reps": [
+    {
+     "cod": "00020",
+     "vlr": 201279.13,
+     "qtde": 1707,
+     "pedidos": 13,
+     "cliNov": 1,
+     "cliCompra": 10,
+     "ticket": 117.91396
+    },
+    {
+     "cod": "00018",
+     "vlr": 97301.705,
+     "qtde": 759,
+     "pedidos": 6,
+     "cliNov": 1,
+     "cliCompra": 5,
+     "ticket": 128.19724
+    },
+    {
+     "cod": "00052",
+     "vlr": 74213.5,
+     "qtde": 605,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 122.666942
+    },
+    {
+     "cod": "00045",
+     "vlr": 65343.8,
+     "qtde": 482,
+     "pedidos": 6,
+     "cliNov": 2,
+     "cliCompra": 6,
+     "ticket": 135.56805
+    },
+    {
+     "cod": "07608",
+     "vlr": 41020.4,
+     "qtde": 306,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 134.053595
+    },
+    {
+     "cod": "06672",
+     "vlr": 34757.9,
+     "qtde": 261,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 133.172031
+    },
+    {
+     "cod": "07520",
+     "vlr": 31552.3,
+     "qtde": 227,
+     "pedidos": 4,
+     "cliNov": 2,
+     "cliCompra": 4,
+     "ticket": 138.996916
+    },
+    {
+     "cod": "00032",
+     "vlr": 29719.6,
+     "qtde": 224,
+     "pedidos": 5,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 132.676786
+    },
+    {
+     "cod": "06679",
+     "vlr": 29473.1,
+     "qtde": 269,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 109.565428
+    },
+    {
+     "cod": "06008",
+     "vlr": 27276.7,
+     "qtde": 233,
+     "pedidos": 4,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 117.067382
+    },
+    {
+     "cod": "00037",
+     "vlr": 18803.8,
+     "qtde": 142,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 132.421127
+    },
+    {
+     "cod": "07606",
+     "vlr": 17449.8,
+     "qtde": 132,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 132.195455
+    },
+    {
+     "cod": "07332",
+     "vlr": 12242.3,
+     "qtde": 107,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 114.414019
+    },
+    {
+     "cod": "00049",
+     "vlr": 9388.9,
+     "qtde": 71,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 132.238028
+    },
+    {
+     "cod": "00038",
+     "vlr": 6817.3,
+     "qtde": 47,
+     "pedidos": 1,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 145.048936
+    },
+    {
+     "cod": "00040",
+     "vlr": 6689.8,
+     "qtde": 52,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 128.65
+    },
+    {
+     "cod": "06693",
+     "vlr": 4803.5,
+     "qtde": 35,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 137.242857
+    }
+   ]
+  },
+  "23": {
+   "de": "2026-03-16",
+   "ate": "2026-03-22",
+   "reps": [
+    {
+     "cod": "00020",
+     "vlr": 91782.09,
+     "qtde": 769,
+     "pedidos": 8,
+     "cliNov": 0,
+     "cliCompra": 5,
+     "ticket": 119.352523
+    },
+    {
+     "cod": "00052",
+     "vlr": 50967.7,
+     "qtde": 383,
+     "pedidos": 5,
+     "cliNov": 3,
+     "cliCompra": 5,
+     "ticket": 133.074935
+    },
+    {
+     "cod": "06672",
+     "vlr": 49693.3,
+     "qtde": 367,
+     "pedidos": 4,
+     "cliNov": 2,
+     "cliCompra": 4,
+     "ticket": 135.404087
+    },
+    {
+     "cod": "07608",
+     "vlr": 49634.3,
+     "qtde": 337,
+     "pedidos": 7,
+     "cliNov": 4,
+     "cliCompra": 6,
+     "ticket": 147.282789
+    },
+    {
+     "cod": "00045",
+     "vlr": 45481.3,
+     "qtde": 337,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 3,
+     "ticket": 134.959347
+    },
+    {
+     "cod": "00032",
+     "vlr": 32238.5,
+     "qtde": 255,
+     "pedidos": 4,
+     "cliNov": 1,
+     "cliCompra": 4,
+     "ticket": 126.42549
+    },
+    {
+     "cod": "07606",
+     "vlr": 30670.5,
+     "qtde": 235,
+     "pedidos": 3,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 130.512766
+    },
+    {
+     "cod": "06008",
+     "vlr": 25188.7,
+     "qtde": 213,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 118.256808
+    },
+    {
+     "cod": "07332",
+     "vlr": 22343.0,
+     "qtde": 190,
+     "pedidos": 3,
+     "cliNov": 3,
+     "cliCompra": 3,
+     "ticket": 117.594737
+    },
+    {
+     "cod": "00040",
+     "vlr": 13496.3,
+     "qtde": 117,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 115.352991
+    },
+    {
+     "cod": "00018",
+     "vlr": 12168.55,
+     "qtde": 90,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 135.206111
+    },
+    {
+     "cod": "07741",
+     "vlr": 11730.9,
+     "qtde": 91,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 128.910989
+    },
+    {
+     "cod": "06679",
+     "vlr": 10679.0,
+     "qtde": 90,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 1,
+     "ticket": 118.655556
+    },
+    {
+     "cod": "07520",
+     "vlr": 10523.2,
+     "qtde": 78,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 134.912821
+    },
+    {
+     "cod": "00037",
+     "vlr": 4725.9,
+     "qtde": 31,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 152.448387
+    }
+   ]
+  },
+  "24": {
+   "de": "2026-03-23",
+   "ate": "2026-03-29",
+   "reps": [
+    {
+     "cod": "07608",
+     "vlr": 78507.365,
+     "qtde": 610,
+     "pedidos": 9,
+     "cliNov": 3,
+     "cliCompra": 5,
+     "ticket": 128.700598
+    },
+    {
+     "cod": "07607",
+     "vlr": 65037.7,
+     "qtde": 523,
+     "pedidos": 4,
+     "cliNov": 2,
+     "cliCompra": 4,
+     "ticket": 124.355067
+    },
+    {
+     "cod": "06672",
+     "vlr": 42691.7,
+     "qtde": 343,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 4,
+     "ticket": 124.465598
+    },
+    {
+     "cod": "00020",
+     "vlr": 37813.28,
+     "qtde": 319,
+     "pedidos": 4,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 118.536928
+    },
+    {
+     "cod": "00049",
+     "vlr": 33759.01,
+     "qtde": 322,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 104.841646
+    },
+    {
+     "cod": "07606",
+     "vlr": 27933.8,
+     "qtde": 212,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 131.763208
+    },
+    {
+     "cod": "06008",
+     "vlr": 23802.6,
+     "qtde": 184,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 129.361957
+    },
+    {
+     "cod": "00045",
+     "vlr": 22251.335,
+     "qtde": 172,
+     "pedidos": 3,
+     "cliNov": 0,
+     "cliCompra": 3,
+     "ticket": 129.368227
+    },
+    {
+     "cod": "07332",
+     "vlr": 20427.8,
+     "qtde": 162,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 126.097531
+    },
+    {
+     "cod": "07320",
+     "vlr": 9021.3,
+     "qtde": 77,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 117.15974
+    },
+    {
+     "cod": "00037",
+     "vlr": 7105.5,
+     "qtde": 55,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 129.190909
+    },
+    {
+     "cod": "00038",
+     "vlr": 5290.8,
+     "qtde": 42,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 125.971429
+    },
+    {
+     "cod": "00032",
+     "vlr": 5028.3,
+     "qtde": 47,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 106.985106
+    },
+    {
+     "cod": "00040",
+     "vlr": 4715.5,
+     "qtde": 35,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 134.728571
+    },
+    {
+     "cod": "00018",
+     "vlr": 1486.1,
+     "qtde": 9,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 165.122222
+    }
+   ]
+  },
+  "25": {
+   "de": "2026-03-30",
+   "ate": "2026-03-31",
+   "reps": [
+    {
+     "cod": "07607",
+     "vlr": 45012.3,
+     "qtde": 357,
+     "pedidos": 3,
+     "cliNov": 2,
+     "cliCompra": 3,
+     "ticket": 126.084874
+    },
+    {
+     "cod": "07741",
+     "vlr": 30026.5,
+     "qtde": 225,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 133.451111
+    },
+    {
+     "cod": "00052",
+     "vlr": 6345.0,
+     "qtde": 50,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 126.9
+    },
+    {
+     "cod": "00040",
+     "vlr": 4585.7,
+     "qtde": 33,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 138.960606
+    },
+    {
+     "cod": "07606",
+     "vlr": 4247.7,
+     "qtde": 33,
+     "pedidos": 1,
+     "cliNov": 0,
+     "cliCompra": 1,
+     "ticket": 128.718182
+    },
+    {
+     "cod": "00032",
+     "vlr": 3765.1,
+     "qtde": 29,
+     "pedidos": 2,
+     "cliNov": 1,
+     "cliCompra": 2,
+     "ticket": 129.831034
+    },
+    {
+     "cod": "07332",
+     "vlr": 3455.4,
+     "qtde": 26,
+     "pedidos": 2,
+     "cliNov": 0,
+     "cliCompra": 2,
+     "ticket": 132.9
+    }
+   ]
+  }
+ },
+ "dias": [
+  {
+   "chave": "2025-10-22",
+   "rotulo": null,
+   "qtde": 247,
+   "vlr": 30404.7,
+   "pedidos": 5
+  },
+  {
+   "chave": "2025-10-23",
+   "rotulo": null,
+   "qtde": 1896,
+   "vlr": 247115.55,
+   "pedidos": 24
+  },
+  {
+   "chave": "2025-10-24",
+   "rotulo": null,
+   "qtde": 901,
+   "vlr": 120184.9,
+   "pedidos": 10
+  },
+  {
+   "chave": "2025-10-25",
+   "rotulo": null,
+   "qtde": 20,
+   "vlr": 2341.0,
+   "pedidos": 1
+  },
+  {
+   "chave": "2025-10-27",
+   "rotulo": null,
+   "qtde": 661,
+   "vlr": 86854.9,
+   "pedidos": 10
+  },
+  {
+   "chave": "2025-10-28",
+   "rotulo": null,
+   "qtde": 303,
+   "vlr": 36887.42,
+   "pedidos": 4
+  },
+  {
+   "chave": "2025-10-29",
+   "rotulo": null,
+   "qtde": 550,
+   "vlr": 73315.0,
+   "pedidos": 6
+  },
+  {
+   "chave": "2025-10-30",
+   "rotulo": null,
+   "qtde": 718,
+   "vlr": 98513.2,
+   "pedidos": 7
+  },
+  {
+   "chave": "2025-10-31",
+   "rotulo": null,
+   "qtde": 348,
+   "vlr": 42007.89,
+   "pedidos": 5
+  },
+  {
+   "chave": "2025-11-01",
+   "rotulo": null,
+   "qtde": 680,
+   "vlr": 91138.0,
+   "pedidos": 10
+  },
+  {
+   "chave": "2025-11-02",
+   "rotulo": null,
+   "qtde": 492,
+   "vlr": 67676.8,
+   "pedidos": 5
+  },
+  {
+   "chave": "2025-11-03",
+   "rotulo": null,
+   "qtde": 545,
+   "vlr": 75388.5,
+   "pedidos": 7
+  },
+  {
+   "chave": "2025-11-04",
+   "rotulo": null,
+   "qtde": 1325,
+   "vlr": 180488.01,
+   "pedidos": 25
+  },
+  {
+   "chave": "2025-11-05",
+   "rotulo": null,
+   "qtde": 917,
+   "vlr": 122399.44,
+   "pedidos": 13
+  },
+  {
+   "chave": "2025-11-06",
+   "rotulo": null,
+   "qtde": 2025,
+   "vlr": 271862.5,
+   "pedidos": 27
+  },
+  {
+   "chave": "2025-11-07",
+   "rotulo": null,
+   "qtde": 748,
+   "vlr": 99185.3,
+   "pedidos": 12
+  },
+  {
+   "chave": "2025-11-09",
+   "rotulo": null,
+   "qtde": 82,
+   "vlr": 11418.8,
+   "pedidos": 2
+  },
+  {
+   "chave": "2025-11-10",
+   "rotulo": null,
+   "qtde": 1534,
+   "vlr": 212347.6,
+   "pedidos": 18
+  },
+  {
+   "chave": "2025-11-11",
+   "rotulo": null,
+   "qtde": 1271,
+   "vlr": 165453.9,
+   "pedidos": 22
+  },
+  {
+   "chave": "2025-11-12",
+   "rotulo": null,
+   "qtde": 922,
+   "vlr": 121534.41,
+   "pedidos": 20
+  },
+  {
+   "chave": "2025-11-13",
+   "rotulo": null,
+   "qtde": 1791,
+   "vlr": 238387.12,
+   "pedidos": 35
+  },
+  {
+   "chave": "2025-11-14",
+   "rotulo": null,
+   "qtde": 1820,
+   "vlr": 240803.0,
+   "pedidos": 29
+  },
+  {
+   "chave": "2025-11-16",
+   "rotulo": null,
+   "qtde": 18,
+   "vlr": 2127.2,
+   "pedidos": 1
+  },
+  {
+   "chave": "2025-11-17",
+   "rotulo": null,
+   "qtde": 712,
+   "vlr": 95231.07,
+   "pedidos": 10
+  },
+  {
+   "chave": "2025-11-18",
+   "rotulo": null,
+   "qtde": 888,
+   "vlr": 114049.2,
+   "pedidos": 11
+  },
+  {
+   "chave": "2025-11-19",
+   "rotulo": null,
+   "qtde": 395,
+   "vlr": 51417.5,
+   "pedidos": 12
+  },
+  {
+   "chave": "2025-11-20",
+   "rotulo": null,
+   "qtde": 555,
+   "vlr": 68996.5,
+   "pedidos": 8
+  },
+  {
+   "chave": "2025-11-21",
+   "rotulo": null,
+   "qtde": 344,
+   "vlr": 46826.6,
+   "pedidos": 2
+  },
+  {
+   "chave": "2025-11-23",
+   "rotulo": null,
+   "qtde": 241,
+   "vlr": 33234.9,
+   "pedidos": 4
+  },
+  {
+   "chave": "2025-11-24",
+   "rotulo": null,
+   "qtde": 259,
+   "vlr": 35160.0,
+   "pedidos": 4
+  },
+  {
+   "chave": "2025-11-25",
+   "rotulo": null,
+   "qtde": 1032,
+   "vlr": 141110.8,
+   "pedidos": 17
+  },
+  {
+   "chave": "2025-11-26",
+   "rotulo": null,
+   "qtde": 918,
+   "vlr": 124553.2,
+   "pedidos": 12
+  },
+  {
+   "chave": "2025-11-27",
+   "rotulo": null,
+   "qtde": 850,
+   "vlr": 110412.0,
+   "pedidos": 10
+  },
+  {
+   "chave": "2025-11-28",
+   "rotulo": null,
+   "qtde": 118,
+   "vlr": 15787.2,
+   "pedidos": 2
+  },
+  {
+   "chave": "2025-11-29",
+   "rotulo": null,
+   "qtde": 77,
+   "vlr": 11030.74,
+   "pedidos": 1
+  },
+  {
+   "chave": "2025-12-01",
+   "rotulo": null,
+   "qtde": 1139,
+   "vlr": 149740.1,
+   "pedidos": 15
+  },
+  {
+   "chave": "2025-12-02",
+   "rotulo": null,
+   "qtde": 998,
+   "vlr": 136734.2,
+   "pedidos": 15
+  },
+  {
+   "chave": "2025-12-03",
+   "rotulo": null,
+   "qtde": 978,
+   "vlr": 130404.41,
+   "pedidos": 18
+  },
+  {
+   "chave": "2025-12-04",
+   "rotulo": null,
+   "qtde": 163,
+   "vlr": 22859.7,
+   "pedidos": 2
+  },
+  {
+   "chave": "2025-12-05",
+   "rotulo": null,
+   "qtde": 504,
+   "vlr": 61996.32,
+   "pedidos": 9
+  },
+  {
+   "chave": "2025-12-08",
+   "rotulo": null,
+   "qtde": 230,
+   "vlr": 29553.84,
+   "pedidos": 4
+  },
+  {
+   "chave": "2025-12-09",
+   "rotulo": null,
+   "qtde": 40,
+   "vlr": 3316.0,
+   "pedidos": 1
+  },
+  {
+   "chave": "2025-12-10",
+   "rotulo": null,
+   "qtde": 6,
+   "vlr": 743.4,
+   "pedidos": 1
+  },
+  {
+   "chave": "2025-12-12",
+   "rotulo": null,
+   "qtde": 21,
+   "vlr": 2331.9,
+   "pedidos": 2
+  },
+  {
+   "chave": "2025-12-16",
+   "rotulo": null,
+   "qtde": 115,
+   "vlr": 16073.5,
+   "pedidos": 3
+  },
+  {
+   "chave": "2025-12-17",
+   "rotulo": null,
+   "qtde": 120,
+   "vlr": 16218.0,
+   "pedidos": 2
+  },
+  {
+   "chave": "2026-01-06",
+   "rotulo": null,
+   "qtde": 363,
+   "vlr": 48662.7,
+   "pedidos": 6
+  },
+  {
+   "chave": "2026-01-07",
+   "rotulo": null,
+   "qtde": 440,
+   "vlr": 61632.0,
+   "pedidos": 6
+  },
+  {
+   "chave": "2026-01-08",
+   "rotulo": null,
+   "qtde": 80,
+   "vlr": 9847.0,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-01-09",
+   "rotulo": null,
+   "qtde": 774,
+   "vlr": 98124.6,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-01-10",
+   "rotulo": null,
+   "qtde": 508,
+   "vlr": 67606.11,
+   "pedidos": 9
+  },
+  {
+   "chave": "2026-01-12",
+   "rotulo": null,
+   "qtde": 489,
+   "vlr": 65056.1,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-01-13",
+   "rotulo": null,
+   "qtde": 1566,
+   "vlr": 205421.2,
+   "pedidos": 17
+  },
+  {
+   "chave": "2026-01-14",
+   "rotulo": null,
+   "qtde": 1317,
+   "vlr": 173609.18,
+   "pedidos": 23
+  },
+  {
+   "chave": "2026-01-15",
+   "rotulo": null,
+   "qtde": 753,
+   "vlr": 96919.01,
+   "pedidos": 12
+  },
+  {
+   "chave": "2026-01-16",
+   "rotulo": null,
+   "qtde": 346,
+   "vlr": 47914.4,
+   "pedidos": 8
+  },
+  {
+   "chave": "2026-01-18",
+   "rotulo": null,
+   "qtde": 400,
+   "vlr": 51661.0,
+   "pedidos": 4
+  },
+  {
+   "chave": "2026-01-19",
+   "rotulo": null,
+   "qtde": 1939,
+   "vlr": 248159.09,
+   "pedidos": 34
+  },
+  {
+   "chave": "2026-01-20",
+   "rotulo": null,
+   "qtde": 1092,
+   "vlr": 140212.8,
+   "pedidos": 23
+  },
+  {
+   "chave": "2026-01-21",
+   "rotulo": null,
+   "qtde": 1362,
+   "vlr": 173305.6,
+   "pedidos": 22
+  },
+  {
+   "chave": "2026-01-22",
+   "rotulo": null,
+   "qtde": 769,
+   "vlr": 98445.43,
+   "pedidos": 19
+  },
+  {
+   "chave": "2026-01-23",
+   "rotulo": null,
+   "qtde": 2022,
+   "vlr": 264144.8,
+   "pedidos": 25
+  },
+  {
+   "chave": "2026-01-25",
+   "rotulo": null,
+   "qtde": 512,
+   "vlr": 66921.8,
+   "pedidos": 5
+  },
+  {
+   "chave": "2026-01-26",
+   "rotulo": null,
+   "qtde": 613,
+   "vlr": 80124.7,
+   "pedidos": 12
+  },
+  {
+   "chave": "2026-01-27",
+   "rotulo": null,
+   "qtde": 1646,
+   "vlr": 214242.57,
+   "pedidos": 20
+  },
+  {
+   "chave": "2026-01-28",
+   "rotulo": null,
+   "qtde": 1173,
+   "vlr": 147710.7,
+   "pedidos": 16
+  },
+  {
+   "chave": "2026-01-29",
+   "rotulo": null,
+   "qtde": 1960,
+   "vlr": 250606.0,
+   "pedidos": 26
+  },
+  {
+   "chave": "2026-01-30",
+   "rotulo": null,
+   "qtde": 456,
+   "vlr": 63667.8,
+   "pedidos": 6
+  },
+  {
+   "chave": "2026-01-31",
+   "rotulo": null,
+   "qtde": 62,
+   "vlr": 8055.8,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-02-01",
+   "rotulo": null,
+   "qtde": 260,
+   "vlr": 33157.72,
+   "pedidos": 5
+  },
+  {
+   "chave": "2026-02-02",
+   "rotulo": null,
+   "qtde": 1179,
+   "vlr": 153332.1,
+   "pedidos": 16
+  },
+  {
+   "chave": "2026-02-03",
+   "rotulo": null,
+   "qtde": 1712,
+   "vlr": 223033.8,
+   "pedidos": 24
+  },
+  {
+   "chave": "2026-02-04",
+   "rotulo": null,
+   "qtde": 1972,
+   "vlr": 245924.8,
+   "pedidos": 21
+  },
+  {
+   "chave": "2026-02-05",
+   "rotulo": null,
+   "qtde": 1904,
+   "vlr": 238802.85,
+   "pedidos": 24
+  },
+  {
+   "chave": "2026-02-06",
+   "rotulo": null,
+   "qtde": 592,
+   "vlr": 76317.8,
+   "pedidos": 8
+  },
+  {
+   "chave": "2026-02-07",
+   "rotulo": null,
+   "qtde": 263,
+   "vlr": 33865.7,
+   "pedidos": 5
+  },
+  {
+   "chave": "2026-02-09",
+   "rotulo": null,
+   "qtde": 770,
+   "vlr": 92384.05,
+   "pedidos": 8
+  },
+  {
+   "chave": "2026-02-10",
+   "rotulo": null,
+   "qtde": 2336,
+   "vlr": 296222.16,
+   "pedidos": 28
+  },
+  {
+   "chave": "2026-02-11",
+   "rotulo": null,
+   "qtde": 1512,
+   "vlr": 197197.1,
+   "pedidos": 15
+  },
+  {
+   "chave": "2026-02-12",
+   "rotulo": null,
+   "qtde": 665,
+   "vlr": 84651.95,
+   "pedidos": 12
+  },
+  {
+   "chave": "2026-02-13",
+   "rotulo": null,
+   "qtde": 955,
+   "vlr": 125161.5,
+   "pedidos": 14
+  },
+  {
+   "chave": "2026-02-14",
+   "rotulo": null,
+   "qtde": 96,
+   "vlr": 13376.4,
+   "pedidos": 2
+  },
+  {
+   "chave": "2026-02-15",
+   "rotulo": null,
+   "qtde": 118,
+   "vlr": 16258.2,
+   "pedidos": 2
+  },
+  {
+   "chave": "2026-02-16",
+   "rotulo": null,
+   "qtde": 1069,
+   "vlr": 138132.87,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-02-17",
+   "rotulo": null,
+   "qtde": 562,
+   "vlr": 71592.8,
+   "pedidos": 7
+  },
+  {
+   "chave": "2026-02-18",
+   "rotulo": null,
+   "qtde": 412,
+   "vlr": 54204.8,
+   "pedidos": 4
+  },
+  {
+   "chave": "2026-02-19",
+   "rotulo": null,
+   "qtde": 1552,
+   "vlr": 198777.8,
+   "pedidos": 13
+  },
+  {
+   "chave": "2026-02-20",
+   "rotulo": null,
+   "qtde": 776,
+   "vlr": 100577.87,
+   "pedidos": 11
+  },
+  {
+   "chave": "2026-02-21",
+   "rotulo": null,
+   "qtde": 85,
+   "vlr": 11998.5,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-02-23",
+   "rotulo": null,
+   "qtde": 1216,
+   "vlr": 154411.4,
+   "pedidos": 16
+  },
+  {
+   "chave": "2026-02-24",
+   "rotulo": null,
+   "qtde": 1163,
+   "vlr": 143133.01,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-02-25",
+   "rotulo": null,
+   "qtde": 1944,
+   "vlr": 249955.5,
+   "pedidos": 22
+  },
+  {
+   "chave": "2026-02-26",
+   "rotulo": null,
+   "qtde": 1604,
+   "vlr": 206161.6,
+   "pedidos": 18
+  },
+  {
+   "chave": "2026-02-27",
+   "rotulo": null,
+   "qtde": 1405,
+   "vlr": 169741.5,
+   "pedidos": 16
+  },
+  {
+   "chave": "2026-02-28",
+   "rotulo": null,
+   "qtde": 46,
+   "vlr": 6926.4,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-03-01",
+   "rotulo": null,
+   "qtde": 678,
+   "vlr": 88963.2,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-03-02",
+   "rotulo": null,
+   "qtde": 1002,
+   "vlr": 127895.02,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-03-03",
+   "rotulo": null,
+   "qtde": 1945,
+   "vlr": 232591.15,
+   "pedidos": 14
+  },
+  {
+   "chave": "2026-03-04",
+   "rotulo": null,
+   "qtde": 1162,
+   "vlr": 146035.12,
+   "pedidos": 17
+  },
+  {
+   "chave": "2026-03-05",
+   "rotulo": null,
+   "qtde": 1793,
+   "vlr": 230427.7,
+   "pedidos": 20
+  },
+  {
+   "chave": "2026-03-06",
+   "rotulo": null,
+   "qtde": 224,
+   "vlr": 28528.6,
+   "pedidos": 3
+  },
+  {
+   "chave": "2026-03-07",
+   "rotulo": null,
+   "qtde": 61,
+   "vlr": 7259.9,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-03-08",
+   "rotulo": null,
+   "qtde": 189,
+   "vlr": 25253.1,
+   "pedidos": 2
+  },
+  {
+   "chave": "2026-03-09",
+   "rotulo": null,
+   "qtde": 616,
+   "vlr": 76518.4,
+   "pedidos": 7
+  },
+  {
+   "chave": "2026-03-10",
+   "rotulo": null,
+   "qtde": 870,
+   "vlr": 112635.0,
+   "pedidos": 14
+  },
+  {
+   "chave": "2026-03-11",
+   "rotulo": null,
+   "qtde": 1063,
+   "vlr": 130644.7,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-03-12",
+   "rotulo": null,
+   "qtde": 1218,
+   "vlr": 157811.27,
+   "pedidos": 14
+  },
+  {
+   "chave": "2026-03-13",
+   "rotulo": null,
+   "qtde": 989,
+   "vlr": 121678.46,
+   "pedidos": 9
+  },
+  {
+   "chave": "2026-03-14",
+   "rotulo": null,
+   "qtde": 1019,
+   "vlr": 122383.1,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-03-15",
+   "rotulo": null,
+   "qtde": 37,
+   "vlr": 5004.3,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-03-16",
+   "rotulo": null,
+   "qtde": 401,
+   "vlr": 51055.9,
+   "pedidos": 5
+  },
+  {
+   "chave": "2026-03-17",
+   "rotulo": null,
+   "qtde": 1073,
+   "vlr": 140296.7,
+   "pedidos": 17
+  },
+  {
+   "chave": "2026-03-18",
+   "rotulo": null,
+   "qtde": 823,
+   "vlr": 107480.25,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-03-19",
+   "rotulo": null,
+   "qtde": 761,
+   "vlr": 92746.89,
+   "pedidos": 6
+  },
+  {
+   "chave": "2026-03-20",
+   "rotulo": null,
+   "qtde": 335,
+   "vlr": 45359.5,
+   "pedidos": 5
+  },
+  {
+   "chave": "2026-03-21",
+   "rotulo": null,
+   "qtde": 99,
+   "vlr": 12653.1,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-03-22",
+   "rotulo": null,
+   "qtde": 91,
+   "vlr": 11730.9,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-03-23",
+   "rotulo": null,
+   "qtde": 325,
+   "vlr": 41696.81,
+   "pedidos": 6
+  },
+  {
+   "chave": "2026-03-24",
+   "rotulo": null,
+   "qtde": 418,
+   "vlr": 51462.2,
+   "pedidos": 4
+  },
+  {
+   "chave": "2026-03-25",
+   "rotulo": null,
+   "qtde": 794,
+   "vlr": 100095.38,
+   "pedidos": 8
+  },
+  {
+   "chave": "2026-03-26",
+   "rotulo": null,
+   "qtde": 585,
+   "vlr": 72085.5,
+   "pedidos": 7
+  },
+  {
+   "chave": "2026-03-27",
+   "rotulo": null,
+   "qtde": 818,
+   "vlr": 96817.41,
+   "pedidos": 10
+  },
+  {
+   "chave": "2026-03-28",
+   "rotulo": null,
+   "qtde": 16,
+   "vlr": 2126.4,
+   "pedidos": 1
+  },
+  {
+   "chave": "2026-03-29",
+   "rotulo": null,
+   "qtde": 156,
+   "vlr": 20588.4,
+   "pedidos": 3
+  },
+  {
+   "chave": "2026-03-30",
+   "rotulo": null,
+   "qtde": 611,
+   "vlr": 78347.9,
+   "pedidos": 8
+  },
+  {
+   "chave": "2026-03-31",
+   "rotulo": null,
+   "qtde": 142,
+   "vlr": 19089.8,
+   "pedidos": 4
+  }
+ ],
+ "acum": {
+  "de": "2025-10-13",
+  "ate": "2026-03-31",
+  "reps": [
+   {
+    "cod": "00032",
+    "vlr": 1894748.501,
+    "qtde": 14417,
+    "pedidos": 245,
+    "cliNov": 19,
+    "cliCompra": 126,
+    "ticket": 131.424603
+   },
+   {
+    "cod": "00045",
+    "vlr": 1431778.19,
+    "qtde": 10646,
+    "pedidos": 151,
+    "cliNov": 13,
+    "cliCompra": 80,
+    "ticket": 134.489779
+   },
+   {
+    "cod": "00037",
+    "vlr": 1236923.77,
+    "qtde": 9099,
+    "pedidos": 109,
+    "cliNov": 12,
+    "cliCompra": 63,
+    "ticket": 135.940628
+   },
+   {
+    "cod": "00018",
+    "vlr": 969828.39,
+    "qtde": 7527,
+    "pedidos": 99,
+    "cliNov": 5,
+    "cliCompra": 57,
+    "ticket": 128.846604
+   },
+   {
+    "cod": "07607",
+    "vlr": 833300.033,
+    "qtde": 6675,
+    "pedidos": 85,
+    "cliNov": 35,
+    "cliCompra": 50,
+    "ticket": 124.838956
+   },
+   {
+    "cod": "00052",
+    "vlr": 752441.74,
+    "qtde": 5961,
+    "pedidos": 54,
+    "cliNov": 6,
+    "cliCompra": 42,
+    "ticket": 126.227435
+   },
+   {
+    "cod": "06672",
+    "vlr": 743783.11,
+    "qtde": 5541,
+    "pedidos": 77,
+    "cliNov": 7,
+    "cliCompra": 44,
+    "ticket": 134.232649
+   },
+   {
+    "cod": "00020",
+    "vlr": 733903.56,
+    "qtde": 6145,
+    "pedidos": 57,
+    "cliNov": 2,
+    "cliCompra": 40,
+    "ticket": 119.431011
+   },
+   {
+    "cod": "06693",
+    "vlr": 635533.915,
+    "qtde": 4910,
+    "pedidos": 89,
+    "cliNov": 6,
+    "cliCompra": 43,
+    "ticket": 129.436643
+   },
+   {
+    "cod": "07606",
+    "vlr": 614276.58,
+    "qtde": 4654,
+    "pedidos": 63,
+    "cliNov": 24,
+    "cliCompra": 39,
+    "ticket": 131.988951
+   },
+   {
+    "cod": "07608",
+    "vlr": 518515.81,
+    "qtde": 3757,
+    "pedidos": 61,
+    "cliNov": 12,
+    "cliCompra": 35,
+    "ticket": 138.013258
+   },
+   {
+    "cod": "06008",
+    "vlr": 413569.175,
+    "qtde": 3464,
+    "pedidos": 35,
+    "cliNov": 2,
+    "cliCompra": 29,
+    "ticket": 119.390639
+   },
+   {
+    "cod": "00035",
+    "vlr": 293020.0,
+    "qtde": 2360,
+    "pedidos": 29,
+    "cliNov": 2,
+    "cliCompra": 22,
+    "ticket": 124.161017
+   },
+   {
+    "cod": "07520",
+    "vlr": 285345.2,
+    "qtde": 2188,
+    "pedidos": 39,
+    "cliNov": 11,
+    "cliCompra": 22,
+    "ticket": 130.413711
+   },
+   {
+    "cod": "07332",
+    "vlr": 282804.265,
+    "qtde": 2311,
+    "pedidos": 32,
+    "cliNov": 10,
+    "cliCompra": 21,
+    "ticket": 122.373113
+   },
+   {
+    "cod": "06679",
+    "vlr": 248355.6,
+    "qtde": 2044,
+    "pedidos": 22,
+    "cliNov": 4,
+    "cliCompra": 17,
+    "ticket": 121.504697
+   },
+   {
+    "cod": "00038",
+    "vlr": 238175.9,
+    "qtde": 1881,
+    "pedidos": 30,
+    "cliNov": 1,
+    "cliCompra": 19,
+    "ticket": 126.621956
+   },
+   {
+    "cod": "00040",
+    "vlr": 158245.5,
+    "qtde": 1235,
+    "pedidos": 18,
+    "cliNov": 0,
+    "cliCompra": 14,
+    "ticket": 128.134008
+   },
+   {
+    "cod": "07320",
+    "vlr": 155030.1,
+    "qtde": 1259,
+    "pedidos": 15,
+    "cliNov": 3,
+    "cliCompra": 11,
+    "ticket": 123.13749
+   },
+   {
+    "cod": "00049",
+    "vlr": 80061.01,
+    "qtde": 702,
+    "pedidos": 7,
+    "cliNov": 1,
+    "cliCompra": 6,
+    "ticket": 114.047023
+   },
+   {
+    "cod": "07741",
+    "vlr": 66184.3,
+    "qtde": 507,
+    "pedidos": 5,
+    "cliNov": 2,
+    "cliCompra": 4,
+    "ticket": 130.541026
+   },
+   {
+    "cod": "07633",
+    "vlr": 16975.6,
+    "qtde": 144,
+    "pedidos": 4,
+    "cliNov": 2,
+    "cliCompra": 2,
+    "ticket": 117.886111
+   }
+  ]
+ },
+ "dias_bruto": [
+  {
+   "key": "2025-10-22",
+   "label": null,
+   "stateCode": null,
+   "population": null,
+   "managerCode": null,
+   "managerName": null,
+   "servedCities": null,
+   "tradeName": null,
+   "taxId": null,
+   "customerStatus": null,
+   "delinquent": null,
+   "cityName": null,
+   "economicGroupCode": null,
+   "economicGroupName": null,
+   "purchaseContact": null,
+   "email": null,
+   "phone": null,
+   "mobilePhone": null,
+   "billingPhone": null,
+   "secondaryPhone": null,
+   "activityBranch": null,
+   "erpClassification": null,
+   "invoiceDeliveryStatus": null,
+   "managementStatus": null,
+   "firstSaleAsProspect": null,
+   "openSchedules": null,
+   "closedServices": null,
+   "openServices": null,
+   "salesPercentage": null,
+   "accumulatedPercentage": null,
+   "abcClass": null,
+   "metrics": {
+    "grossValue": 31050.300000000003,
+    "netValue": 30404.700000000004,
+    "discountValue": 645.6500000000001,
+    "discountPercentage": 2.0793679932238978,
+    "commissionValue": 0.0,
+    "commissionPercentage": 0.0,
+    "attendantCommissionPercentage": null,
+    "freightValue": null,
+    "averagePrice": 123.09595141700406,
+    "averageKgPrice": null,
+    "quantity": 247.0,
+    "quantityPercentage": 0.2529675034053318,
+    "meterQuantity": null,
+    "kgQuantity": null,
+    "itemQuantity": null,
+    "depth": null,
+    "averageTerm": 65.39477449210155,
+    "averageTermValue": 1988308.5,
+    "purchasingCustomers": 2.0,
+    "averageItems": null,
+    "collectionReferences": null,
+    "collectionUsage": null,
+    "activeCustomers": null,
+    "newCustomers": null,
+    "averageSale": 15202.350000000002,
+    "averageSaleUnits": 123.5,
+    "ticketCount": 5.0,
+    "averageTicket": 6080.9400000000005,
+    "averageTicketUnits": 49.4,
+    "profitability": null,
+    "profitabilityPercentage": null,
+    "collectionReferenceTotal": null,
+    "productMixPercentage": null
+   }
+  },
+  {
+   "key": "2025-10-23",
+   "label": null,
+   "stateCode": null,
+   "population": null,
+   "managerCode": null,
+   "managerName": null,
+   "servedCities": null,
+   "tradeName": null,
+   "taxId": null,
+   "customerStatus": null,
+   "delinquent": null,
+   "cityName": null,
+   "economicGroupCode": null,
+   "economicGroupName": null,
+   "purchaseContact": null,
+   "email": null,
+   "phone": null,
+   "mobilePhone": null,
+   "billingPhone": null,
+   "secondaryPhone": null,
+   "activityBranch": null,
+   "erpClassification": null,
+   "invoiceDeliveryStatus": null,
+   "managementStatus": null,
+   "firstSaleAsProspect": null,
+   "openSchedules": null,
+   "closedServices": null,
+   "openServices": null,
+   "salesPercentage": null,
+   "accumulatedPercentage": null,
+   "abcClass": null,
+   "metrics": {
+    "grossValue": 251576.40000000005,
+    "netValue": 247115.55300000004,
+    "discountValue": 4460.859999999998,
+    "discountPercentage": 1.773163142488722,
+    "commissionValue": 0.0,
+    "commissionPercentage": 0.0,
+    "attendantCommissionPercentage": null,
+    "freightValue": null,
+    "averagePrice": 130.33520727848102,
+    "averageKgPrice": null,
+    "quantity": 1896.0,
+    "quantityPercentage": 1.9418072326174456,
+    "meterQuantity": null,
+    "kgQuantity": null,
+    "itemQuantity": null,
+    "depth": null,
+    "averageTerm": 83.93725679419298,
+    "averageTermValue": 20742201.630000006,
+    "purchasingCustomers": 9.0,
+    "averageItems": null,
+    "collectionReferences": null,
+    "collectionUsage": null,
+    "activeCustomers": null,
+    "newCustomers": null,
+    "averageSale": 27457.28366666667,
+    "averageSaleUnits": 210.66666666666666,
+    "ticketCount": 24.0,
+    "averageTicket": 10296.481375000001,
+    "averageTicketUnits": 79.0,
+    "profitability": null,
+    "profitabilityPercentage": null,
+    "collectionReferenceTotal": null,
+    "productMixPercentage": null
+   }
+  },
+  {
+   "key": "2025-10-24",
+   "label": null,
+   "stateCode": null,
+   "population": null,
+   "managerCode": null,
+   "managerName": null,
+   "servedCities": null,
+   "tradeName": null,
+   "taxId": null,
+   "customerStatus": null,
+   "delinquent": null,
+   "cityName": null,
+   "economicGroupCode": null,
+   "economicGroupName": null,
+   "purchaseContact": null,
+   "email": null,
+   "phone": null,
+   "mobilePhone": null,
+   "billingPhone": null,
+   "secondaryPhone": null,
+   "activityBranch": null,
+   "erpClassification": null,
+   "invoiceDeliveryStatus": null,
+   "managementStatus": null,
+   "firstSaleAsProspect": null,
+   "openSchedules": null,
+   "closedServices": null,
+   "openServices": null,
+   "salesPercentage": null,
+   "accumulatedPercentage": null,
+   "abcClass": null,
+   "metrics": {
+    "grossValue": 120184.89999999983,
+    "netValue": 120184.89999999983,
+    "discountValue": 0.0,
+    "discountPercentage": 0.0,
+    "commissionValue": 0.0,
+    "commissionPercentage": 0.0,
+    "attendantCommissionPercentage": null,
+    "freightValue": null,
+    "averagePrice": 133.39056603773565,
+    "averageKgPrice": null,
+    "quantity": 901.0,
+    "quantityPercentage": 0.9227680994664127,
+    "meterQuantity": null,
+    "kgQuantity": null,
+    "itemQuantity": null,
+    "depth": null,
+    "averageTerm": 100.88542737065985,
+    "averageTermValue": 12124905.0,
+    "purchasingCustomers": 4.0,
+    "averageItems": null,
+    "collectionReferences": null,
+    "collectionUsage": null,
+    "activeCustomers": null,
+    "newCustomers": null,
+    "averageSale": 30046.22499999996,
+    "averageSaleUnits": 225.25,
+    "ticketCount": 10.0,
+    "averageTicket": 12018.489999999983,
+    "averageTicketUnits": 90.1,
+    "profitability": null,
+    "profitabilityPercentage": null,
+    "collectionReferenceTotal": null,
+    "productMixPercentage": null
+   }
+  }
+ ],
+ "conferencia": {
+  "ate_30_11_2025": 26203,
+  "ate_28_12_2025": 30504,
+  "esperado_30_11": 26203,
+  "esperado_31_12": 30504
+ },
+ "atualizado_em": "08/12/2026 11:07"
+}
