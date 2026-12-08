@@ -686,9 +686,14 @@ var dDia=[];
 var filtroAtual='acumulado';
 var mesAtual=11, semanaAtual=7;
 var SEM_INI=new Date(2026,9,12), VENDA_INI=new Date(2026,9,13), VENDA_FIM=new Date(2027,2,26), N_SEMANAS=24;
-var RECESSO_INI=new Date(2026,11,21), RECESSO_FIM=new Date(2027,0,4), N_SEM_VENDA=22;
+var RECESSO_INI=new Date(2026,11,14), RECESSO_FIM=new Date(2027,0,4), N_SEM_VENDA=21;
+// Inverno 2026 acumulado (total do grupo) nos fechamentos conhecidos, para comparar no mesmo dia do calendario
+var BASE_INV26=[[new Date(2025,9,13),0],[new Date(2025,10,16),19814],[new Date(2025,10,30),26203],[new Date(2025,11,31),30504]];
+var INV26=null;   // inv26.json (venda dia a dia do Inverno 2026, buscada pelo robo)
+function baseInv26(d){var a=new Date(d.getFullYear()-1,d.getMonth(),d.getDate());
+  if(INV26&&INV26.dias&&INV26.dias.length){var iso=a.getFullYear()+'-'+('0'+(a.getMonth()+1)).slice(-2)+'-'+('0'+a.getDate()).slice(-2),v=0;INV26.dias.forEach(function(x){if(x.chave<=iso)v+=x.qtde;});return {v:v,d:a,exato:true};}var B=BASE_INV26;if(a<B[0][0]||a>B[B.length-1][0])return null;for(var i=1;i<B.length;i++){if(a<=B[i][0]){var f=(a-B[i-1][0])/(B[i][0]-B[i-1][0]);return {v:B[i-1][1]+f*(B[i][1]-B[i-1][1]),d:a};}}return null;}
 function diasEf(d){var t=(d-VENDA_INI)/864e5;var ov=Math.max(0,Math.min(d,RECESSO_FIM)-RECESSO_INI)/864e5;return t-ov;}
-function semVenda(n){return n<=10?n:(n>=13?n-2:null);}
+function semVenda(n){return n<=9?n:(n>=13?n-3:null);}
 function semVendaTxt(n){var v=semVenda(n);return v===null?'RECESSO':String(v);}
 var DATA_ATUALIZACAO='30/11/2026';
 var DATA_DADOS_ATE='27/11/2026';
@@ -3684,7 +3689,7 @@ function renderTop5(listaAcum){
 }
 
 function renderGrupo(){
-  var sn=semanaAtual,sp=semPeriodo(sn),msg='A colecao Inverno 2027 esta aberta! Cada visita, cada pedido conta. Vamos juntos para o melhor resultado!',falt=Math.max(0,N_SEM_VENDA-(semVenda(sn)===null?10:semVenda(sn)));
+  var sn=semanaAtual,sp=semPeriodo(sn),msg='A colecao Inverno 2027 esta aberta! Cada visita, cada pedido conta. Vamos juntos para o melhor resultado!',falt=Math.max(0,N_SEM_VENDA-(semVenda(sn)===null?9:semVenda(sn)));
   setText('g-semn',sn);setText('g-per',sp);setText('g-falt',falt);
   var listaAcum=buildLista(dAcum),listaSem=buildLista(dSem);
   var dest=calcDestaques(listaSem);
@@ -4425,16 +4430,21 @@ function renderTV(){
   // meta x tempo decorrido
   var h0=new Date(); h0.setHours(0,0,0,0);
   var tp=Math.min(Math.max(diasEf(h0)/diasEf(VENDA_FIM)*100,0),100);
-  var pm=total/META_COLECAO*100, esp=tp/100*META_COLECAO, dif=total-esp;
-  var st=(dif>=0?'<div class="tv-status ok">▲ '+tvN(dif)+' peças acima do esperado para hoje':'<div class="tv-status bad">▼ '+tvN(-dif)+' peças abaixo do esperado para hoje')
-    +'<small>Esperado até hoje: '+tvN(esp)+' peças ('+tvP(tp)+'% do prazo da coleção já passou)</small></div>';
+  var pm=total/META_COLECAO*100;
+  var dref=new Date(h0); dref.setDate(dref.getDate()-1);   // dados vao ate ontem
+  var mm=(DATA_DADOS_ATE||'').match(/^(\d\d)\/(\d\d)\/(\d{4})$/); if(mm) dref=new Date(parseInt(mm[3],10),parseInt(mm[2],10)-1,parseInt(mm[1],10));
+  if(qtdeHoje()>0) dref=new Date(dref.getFullYear(),dref.getMonth(),dref.getDate()+1);   // inclui os pedidos de hoje
+  var bs=baseInv26(dref), st='', esp=bs?bs.v:null;
+  if(bs){var dv=(total/bs.v-1)*100;var d26=('0'+bs.d.getDate()).slice(-2)+'/'+('0'+(bs.d.getMonth()+1)).slice(-2)+'/'+bs.d.getFullYear();
+    st='<div class="tv-status '+(dv>=0?'ok':'bad')+'">'+(dv>=0?'▲ ':'▼ ')+tvP(Math.abs(dv))+'% '+(dv>=0?'acima':'abaixo')+' do Inverno 2026 no mesmo período'
+      +'<small>Inverno 2026 até '+d26+': '+(bs.exato?'':'cerca de ')+tvN(bs.v)+' peças</small></div>';}
   var dd=function(d){return ('0'+d.getDate()).slice(-2)+'/'+('0'+(d.getMonth()+1)).slice(-2)+'/'+d.getFullYear();};
   document.getElementById('tv-meta').innerHTML=
     '<div class="tv-lbl">Meta da coleção</div>'
     +'<div class="tv-meta-row"><div class="tv-big">'+tvN(total)+'</div><div class="tv-of">de '+tvN(META_COLECAO)+' peças</div><div class="tv-pct">'+tvP(pm)+'%</div></div>'
     +(qtdeHoje()>0?'<div class="tv-incl">inclui '+tvN(qtdeHoje())+' peças de hoje</div>':'')
     +'<div class="tv-bar"><div class="tv-bar-fill" style="width:'+Math.min(pm,100).toFixed(1)+'%"></div>'
-    +'<div class="tv-bar-mark" style="left:'+tp.toFixed(1)+'%"><span>esperado hoje</span></div></div>'
+    +(bs?'<div class="tv-bar-mark" style="left:'+Math.min(bs.v/META_COLECAO*100,100).toFixed(1)+'%"><span>Inverno 2026</span></div>':'')+'</div>'
     +st+'<div class="tv-time"><span>'+dd(VENDA_INI)+'</span><span>'+dd(VENDA_FIM)+'</span></div>';
   document.getElementById('tv-hoje').innerHTML=tvHoje();
   var k=function(v,s){return '<div class="tv-card tv-kpi"><div class="tv-lbl">'+s[0]+'</div><div class="v">'+v+'</div><div class="s">'+s[1]+'</div></div>';};
@@ -4477,6 +4487,7 @@ renderTV();
 // Se dados.json não existir / falhar / vier vazio, o painel segue com os dados embutidos.
 // ============================================================
 var AUTO_DADOS = true;
+var INV26_ATE=null;   // Inverno 2026 acumulado ate o mesmo dia do ano passado (robo, por representante)
 function aplicarDadosJson(d){
   if(!d || !d.acum || !d.acum.reps || !d.acum.reps.length) return false;   // proteção: nunca zera o painel
   dAcum=d.acum.reps.slice();
@@ -4503,6 +4514,7 @@ function aplicarDadosJson(d){
   // datas do cabeçalho
   if(d.atualizado_em) DATA_ATUALIZACAO=d.atualizado_em;
   if(partes.length===3) DATA_DADOS_ATE=partes[2]+'/'+partes[1]+'/'+partes[0];
+  if(d.inv26_ate&&d.inv26_ate.reps&&d.inv26_ate.reps.length) INV26_ATE=d.inv26_ate;
   return true;
 }
 // aviso (âmbar) se o robô deveria ter rodado e não rodou: dados mais antigos que o esperado
@@ -4532,12 +4544,19 @@ function carregarDadosAuto(){
     if(d.atualizado_iso && d.atualizado_iso===_ultimoIso){ avisoDadosDesatualizados(d); return; }   // nada novo
     if(aplicarDadosJson(d)){
       _ultimoIso=d.atualizado_iso||null;
-      initPeriodo(); renderGerencial(); renderGrupo(); renderDatasAtualizacao(); renderTV(); avisoDadosDesatualizados(d);
+      initPeriodo(); renderGerencial(); renderGrupo(); renderDatasAtualizacao(); renderTV(); try{renderComparativoPeriodo();}catch(e){} avisoDadosDesatualizados(d);
     }
   }).catch(function(e){ if(window.console) console.warn('dados.json indisponível, usando dados embutidos:',e); });
 }
+function carregarInv26(){
+  if(!AUTO_DADOS || typeof fetch!=='function') return;
+  fetch('inv26.json?t='+Date.now(),{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(function(d){
+    if(d&&d.dias&&d.dias.length){ INV26=d; renderTV(); }
+  }).catch(function(e){ if(window.console) console.warn('inv26.json indisponível (usa estimativa):',e); });
+}
 carregarDadosAuto();
 carregarHoje();
+carregarInv26();
 setInterval(carregarDadosAuto, 15*60*1000);   // a TV confere sozinha a cada 15 min se saiu dado novo
 setInterval(carregarHoje, 5*60*1000);        // pedidos do dia: confere a cada 5 min
 // abrir direto no Painel (sem cabeçalho): index.html?painel  (ou ?tv)
@@ -4552,7 +4571,24 @@ var COMP_INV26_SOBRA = [];
 
 
 var COMP_PER_SNAPS = {"1611": {"00032": [5246, 34, 2, "00032 - Emanuel Balzan Silveira"], "00037": [3945, 22, 6, "00037 - Marcio Luis Schons"], "00018": [3292, 27, 2, "00018 - Rafael Novak"], "00045": [2039, 13, 1, "00045 - Svf Representacoes Ltda"], "06693": [2190, 15, 2, "06693 - Jose Pedro Giacomini"], "06672": [1088, 6, 2, "06672 - Jose Danilo S Cruz"], "07606": [918, 7, 5, "07606 - W J De Oliveira Representacoes"], "07520": [433, 4, 0, "07520 - Da Vitoria Representacoes Ltda"], "07608": [375, 2, 0, "07608 - R Perruti Representacoes Ltda"], "00040": [255, 2, 0, "00040 - Luiz V.Apolinario"], "06008": [33, 1, 0, "00049 - Nordeste Do Brasil Representacoes"]}, "3011": {"00032": [6822, 43, 2, "00032 - Emanuel Balzan Silveira"], "00037": [5037, 29, 8, "00037 - Marcio Luis Schons"], "00018": [3409, 28, 2, "00018 - Rafael Novak"], "06693": [2753, 20, 3, "06693 - Jose Pedro Giacomini"], "00045": [2544, 18, 3, "00045 - Svf Representacoes Ltda"], "07606": [1712, 12, 8, "07606 - W J De Oliveira Representacoes"], "06672": [1179, 7, 2, "06672 - Jose Danilo S Cruz"], "07608": [690, 4, 0, "07608 - R Perruti Representacoes Ltda"], "07607": [678, 4, 3, "07607 - Multivisao Marketing, Gestao E Consultoria"], "07520": [565, 6, 2, "07520 - Da Vitoria Representacoes Ltda"], "00052": [344, 2, 0, "00052 - M. C. Ferreira Filho"], "00040": [255, 2, 0, "00040 - Luiz V.Apolinario"], "07890": [182, 1, 0, "00038 - Jose Carlos Pereira De Oliveira Re"], "06008": [33, 1, 0, "00049 - Nordeste Do Brasil Representacoes"]}, "3112": {"00032": [7892, 55, 6, "00032 - Emanuel Balzan Silveira"], "00037": [5732, 33, 8, "00037 - Marcio Luis Schons"], "00045": [3725, 25, 4, "00045 - Svf Representacoes Ltda"], "00018": [3471, 29, 3, "00018 - Rafael Novak"], "06693": [2842, 21, 3, "06693 - Jose Pedro Giacomini"], "07606": [1801, 13, 9, "07606 - W J De Oliveira Representacoes"], "06672": [1305, 8, 2, "06672 - Jose Danilo S Cruz"], "07607": [985, 6, 4, "07607 - Multivisao Marketing, Gestao E Consultoria"], "07608": [849, 6, 0, "07608 - R Perruti Representacoes Ltda"], "07520": [666, 7, 3, "07520 - Da Vitoria Representacoes Ltda"], "00052": [498, 3, 0, "00052 - M. C. Ferreira Filho"], "00040": [373, 3, 0, "00040 - Luiz V.Apolinario"], "07890": [182, 1, 0, "00038 - Jose Carlos Pereira De Oliveira Re"], "07741": [110, 1, 1, "07633 - Dl Gestao De Moda Ltda"], "06008": [33, 1, 0, "00049 - Nordeste Do Brasil Representacoes"], "00020": [40, 1, 0, "00020 - Laudemiro De Andrade Moura Junior"]}};
-function renderComparativoPeriodo(){ renderCompPer('comp-periodo-3011','3011'); renderCompPer('comp-periodo-3112','3112'); }
+function montarSnapHoje(){
+  var wrap=document.getElementById('comp-hoje-wrap'); if(!wrap) return;
+  if(!INV26_ATE){ wrap.style.display='none'; return; }
+  var idx={}; INV26_ATE.reps.forEach(function(r){idx[r.cod]=r;});
+  var snap={};
+  COMP_INV26.forEach(function(b){
+    var codes=(b.par.match(/\d{5}(?= - )/g))||[]; if(!codes.length) return;
+    var q=0,c=0,n=0; codes.forEach(function(k){var r=idx[k]; if(r){q+=r.qtde;c+=r.cliCompra;n+=r.cliNov;}});
+    snap[b.cod]=[q,c,n,b.par];
+  });
+  COMP_PER_SNAPS['hoje']=snap;
+  var p=INV26_ATE.ate.split('-'), dd=p[2]+'/'+p[1]+'/'+p[0], q=DATA_DADOS_ATE||'';
+  setText('comp-hoje-tit','Comparativo por período — até '+q.slice(0,5)+' (mesmo dia da coleção anterior)');
+  setText('comp-hoje-sub','Inverno 2027 acumulado até '+q+' × Inverno 2026 acumulado até '+dd+', por representante. Atualiza sozinho todo dia.');
+  wrap.style.display='';
+  renderCompPer('comp-periodo-hoje','hoje');
+}
+function renderComparativoPeriodo(){ montarSnapHoje(); renderCompPer('comp-periodo-3011','3011'); renderCompPer('comp-periodo-3112','3112'); }
 function renderCompPer(elId,key){
   var COMP_PER_SNAP=COMP_PER_SNAPS[key];
   var el=document.getElementById(elId); if(!el) return;
@@ -4674,6 +4710,7 @@ function renderComparativoAba(){
 </script>
 <!-- ===== COMPARATIVO ===== -->
 <div class="view" id="view-comparativo">
+  <div id="comp-hoje-wrap" style="display:none"><div class="sec" id="comp-hoje-tit"></div><p id="comp-hoje-sub" style="font-size:.78rem;color:var(--muted);margin-bottom:14px;"></p><div id="comp-periodo-hoje" style="margin-bottom:34px"></div></div>
   <div class="sec">Comparativo por período — até 30/11</div><p style="font-size:.78rem;color:var(--muted);margin-bottom:14px;">Inverno 2027 acumulado até a data dos dados × Inverno 2026 acumulado <b>até 30/11/2025</b>, por representante.</p><div id="comp-periodo-3011" style="margin-bottom:34px"></div><div class="sec">Comparativo por período — até final de dezembro</div><p style="font-size:.78rem;color:var(--muted);margin-bottom:14px;">Inverno 2027 acumulado até a data dos dados × Inverno 2026 acumulado <b>até 31/12/2025</b>, por representante.</p><div id="comp-periodo-3112" style="margin-bottom:34px"></div><div class="sec">Comparativo Inverno 2027 × Inverno 2026 (coleção inteira)</div>
   <p style="font-size:.78rem;color:var(--muted);margin-bottom:14px;">Compara o acumulado do Inverno 2027 (venda de 13/10/2026 a 26/03/2027) com o <b>total final</b> do Inverno 2026, por representante.</p>
   <div id="comp-table"></div>
