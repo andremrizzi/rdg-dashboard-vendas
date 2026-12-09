@@ -1,12 +1,19 @@
 {
  "data": "2026-12-09",
- "atualizado_em": "09/12/2026 10:30",
- "atualizado_iso": "2026-12-09T10:30:01",
+ "atualizado_em": "09/12/2026 11:30",
+ "atualizado_iso": "2026-12-09T11:30:01",
  "reps": [
   {
    "cod": "07890",
    "qtde": 168,
    "pedidos": 1,
+   "cliCompra": 1,
+   "cliNov": 0
+  },
+  {
+   "cod": "08281",
+   "qtde": 149,
+   "pedidos": 3,
    "cliCompra": 1,
    "cliNov": 0
   },
@@ -18,5 +25,5 @@
    "cliNov": 0
   }
  ],
- "publicado_iso": "2026-12-09T10:30:01"
+ "publicado_iso": "2026-12-09T11:30:01"
 }
